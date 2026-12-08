@@ -1,0 +1,579 @@
+player_id,canonical_player_name,team_id,team_name,season,membership_start_date,membership_end_date,membership_type,source,source_date,verification_status
+P_RUTURAJ_GAIKWAD,Ruturaj Gaikwad,CSK,Chennai Super Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_DEVON_CONWAY,Devon Conway,CSK,Chennai Super Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_R_RAVINDRA,R Ravindra,CSK,Chennai Super Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_SHIVAM_DUBE,Shivam Dube,CSK,Chennai Super Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_DJ_HOODA,DJ Hooda,CSK,Chennai Super Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_MS_DHONI,MS Dhoni,CSK,Chennai Super Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_RAVICHANDRAN_ASHWIN,Ravichandran Ashwin,CSK,Chennai Super Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_NOOR_AHMAD,Noor Ahmad,CSK,Chennai Super Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_MATHEESHA_PATHIRANA,Matheesha Pathirana,CSK,Chennai Super Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_RA_TRIPATHI,RA Tripathi,CSK,Chennai Super Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_KK_AHMED,KK Ahmed,CSK,Chennai Super Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_V_SHANKAR,V Shankar,CSK,Chennai Super Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_M_CHOUDHARY,M Choudhary,CSK,Chennai Super Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_A_KAMBOJ,A Kamboj,CSK,Chennai Super Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_N_ELLIS,N Ellis,CSK,Chennai Super Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_S_GOPAL,S Gopal,CSK,Chennai Super Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_KAMLESH_NAGARKOTI,Kamlesh Nagarkoti,CSK,Chennai Super Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_SHAIK_RASHEED,Shaik Rasheed,CSK,Chennai Super Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_GURJAPNEET_SINGH,Gurjapneet Singh,CSK,Chennai Super Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_JAMIE_OVERTON,Jamie Overton,CSK,Chennai Super Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_SANJU_SAMSON,Sanju Samson,CSK,Chennai Super Kings,2026,2026-01-01,2026-12-31,trade,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_ROHIT_SHARMA,Rohit Sharma,MI,Mumbai Indians,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_WILL_JACKS,Will Jacks,MI,Mumbai Indians,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_TILAK_VARMA,Tilak Varma,MI,Mumbai Indians,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_SURYAKUMAR_YADAV,Suryakumar Yadav,MI,Mumbai Indians,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_HARDIK_PANDYA,Hardik Pandya,MI,Mumbai Indians,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_NAMAN_DHIR,Naman Dhir,MI,Mumbai Indians,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_ROBIN_MINZ,Robin Minz,MI,Mumbai Indians,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_MITCHELL_SANTNER,Mitchell Santner,MI,Mumbai Indians,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_DEEPAK_CHAHAR,Deepak Chahar,MI,Mumbai Indians,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_TRENT_BOULT,Trent Boult,MI,Mumbai Indians,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_JASPRIT_BUMRAH,Jasprit Bumrah,MI,Mumbai Indians,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_KARN_SHARMA,Karn Sharma,MI,Mumbai Indians,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_RJW_TOPLEY,RJW Topley,MI,Mumbai Indians,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_ARJUN_TENDULKAR,Arjun Tendulkar,MI,Mumbai Indians,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_ASHWANI_KUMAR,Ashwani Kumar,MI,Mumbai Indians,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_LIZAAD_WILLIAMS,Lizaad Williams,MI,Mumbai Indians,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_CORBIN_BOSCH,Corbin Bosch,MI,Mumbai Indians,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_RAJ_ANGAD_BAWA,Raj Angad Bawa,MI,Mumbai Indians,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_RYAN_RICKELTON,Ryan Rickelton,MI,Mumbai Indians,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_BEVON_JACOBS,Bevon Jacobs,MI,Mumbai Indians,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_VIRAT_KOHLI,Virat Kohli,RCB,Royal Challengers Bengaluru,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_PHIL_SALT,Phil Salt,RCB,Royal Challengers Bengaluru,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_RAJAT_PATIDAR,Rajat Patidar,RCB,Royal Challengers Bengaluru,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_LIAM_LIVINGSTONE,Liam Livingstone,RCB,Royal Challengers Bengaluru,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_JITESH_SHARMA,Jitesh Sharma,RCB,Royal Challengers Bengaluru,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_TIM_DAVID,Tim David,RCB,Royal Challengers Bengaluru,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_KRUNAL_PANDYA,Krunal Pandya,RCB,Royal Challengers Bengaluru,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_BHUVNESHWAR_KUMAR,Bhuvneshwar Kumar,RCB,Royal Challengers Bengaluru,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_SWAPNIL_SINGH,Swapnil Singh,RCB,Royal Challengers Bengaluru,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_JOSH_HAZLEWOOD,Josh Hazlewood,RCB,Royal Challengers Bengaluru,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_YASH_DAYAL,Yash Dayal,RCB,Royal Challengers Bengaluru,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_DEVDUTT_PADIKKAL,Devdutt Padikkal,RCB,Royal Challengers Bengaluru,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_RASIKH_SALAM,Rasikh Salam,RCB,Royal Challengers Bengaluru,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_SUYASH_SHARMA,Suyash Sharma,RCB,Royal Challengers Bengaluru,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_LUNGI_NGIDI,Lungi Ngidi,RCB,Royal Challengers Bengaluru,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_NUWAN_THUSHARA,Nuwan Thushara,RCB,Royal Challengers Bengaluru,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_JACOB_BETHELL,Jacob Bethell,RCB,Royal Challengers Bengaluru,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_MANOJ_BHANDAGE,Manoj Bhandage,RCB,Royal Challengers Bengaluru,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_SWASTIK_CHHIKARA,Swastik Chhikara,RCB,Royal Challengers Bengaluru,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_ROMARIO_SHEPHERD,Romario Shepherd,RCB,Royal Challengers Bengaluru,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_ABHINANDAN_SINGH,Abhinandan Singh,RCB,Royal Challengers Bengaluru,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_MOHIT_RATHEE,Mohit Rathee,RCB,Royal Challengers Bengaluru,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_VENKATESH_IYER,Venkatesh Iyer,RCB,Royal Challengers Bengaluru,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_JACOB_DUFFY,Jacob Duffy,RCB,Royal Challengers Bengaluru,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_QUINTON_DE_KOCK,Quinton de Kock,KKR,Kolkata Knight Riders,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_SUNIL_NARINE,Sunil Narine,KKR,Kolkata Knight Riders,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_AJINKYA_RAHANE,Ajinkya Rahane,KKR,Kolkata Knight Riders,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_RINKU_SINGH,Rinku Singh,KKR,Kolkata Knight Riders,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_ANDRE_RUSSELL,Andre Russell,KKR,Kolkata Knight Riders,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_RAMANDEEP_SINGH,Ramandeep Singh,KKR,Kolkata Knight Riders,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_AS_ROY,AS Roy,KKR,Kolkata Knight Riders,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_HARSHIT_RANA,Harshit Rana,KKR,Kolkata Knight Riders,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_ANRICH_NORTJE,Anrich Nortje,KKR,Kolkata Knight Riders,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_VARUN_CHAKRAVARTHY,Varun Chakravarthy,KKR,Kolkata Knight Riders,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_RAHMANULLAH_GURBAZ,Rahmanullah Gurbaz,KKR,Kolkata Knight Riders,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_VG_ARORA,VG Arora,KKR,Kolkata Knight Riders,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_M_MARKANDE,M Markande,KKR,Kolkata Knight Riders,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_R_POWELL,R Powell,KKR,Kolkata Knight Riders,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_MK_PANDEY,MK Pandey,KKR,Kolkata Knight Riders,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_MOEEN_ALI,Moeen Ali,KKR,Kolkata Knight Riders,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_UMRAN_MALIK,Umran Malik,KKR,Kolkata Knight Riders,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_SPENCER_JOHNSON,Spencer Johnson,KKR,Kolkata Knight Riders,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_A_RAGHUVANSHI,A Raghuvanshi,KKR,Kolkata Knight Riders,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_LALLU_YADAV,Lallu Yadav,KKR,Kolkata Knight Riders,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_TRAVIS_HEAD,Travis Head,SRH,Sunrisers Hyderabad,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_ABHISHEK_SHARMA,Abhishek Sharma,SRH,Sunrisers Hyderabad,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_ISHAN_KISHAN,Ishan Kishan,SRH,Sunrisers Hyderabad,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_NITISH_KUMAR_REDDY,Nitish Kumar Reddy,SRH,Sunrisers Hyderabad,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_HEINRICH_KLAASEN,Heinrich Klaasen,SRH,Sunrisers Hyderabad,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_ABHINAV_MANOHAR,Abhinav Manohar,SRH,Sunrisers Hyderabad,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_PAT_CUMMINS,Pat Cummins,SRH,Sunrisers Hyderabad,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_HARSHAL_PATEL,Harshal Patel,SRH,Sunrisers Hyderabad,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_MOHAMMAD_SHAMI,Mohammad Shami,SRH,Sunrisers Hyderabad,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_RAHUL_CHAHAR,Rahul Chahar,SRH,Sunrisers Hyderabad,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_ADAM_ZAMPA,Adam Zampa,SRH,Sunrisers Hyderabad,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_ATHARVA_TAIDE,Atharva Taide,SRH,Sunrisers Hyderabad,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_JAYDEV_UNADKAT,Jaydev Unadkat,SRH,Sunrisers Hyderabad,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_SIMARJEET_SINGH,Simarjeet Singh,SRH,Sunrisers Hyderabad,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_SACHIN_BABY,Sachin Baby,SRH,Sunrisers Hyderabad,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_BRYCE_STREET,Bryce Street,SRH,Sunrisers Hyderabad,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_ZEESHAN_ANSARI,Zeeshan Ansari,SRH,Sunrisers Hyderabad,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_WIAAN_MULDER,Wiaan Mulder,SRH,Sunrisers Hyderabad,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_KL_RAHUL,KL Rahul,DC,Delhi Capitals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_JAKE_FRASER_MCGURK,Jake Fraser-McGurk,DC,Delhi Capitals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_ABISHEK_POREL,Abishek Porel,DC,Delhi Capitals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_FAF_DU_PLESSIS,Faf du Plessis,DC,Delhi Capitals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_TRISTAN_STUBBS,Tristan Stubbs,DC,Delhi Capitals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_AXAR_PATEL,Axar Patel,DC,Delhi Capitals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_ASHUTOSH_SHARMA,Ashutosh Sharma,DC,Delhi Capitals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_MITCHELL_STARC,Mitchell Starc,DC,Delhi Capitals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_KULDEEP_YADAV,Kuldeep Yadav,DC,Delhi Capitals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_MUKESH_KUMAR,Mukesh Kumar,DC,Delhi Capitals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_T_NATARAJAN,T Natarajan,DC,Delhi Capitals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_HARRY_BROOK,Harry Brook,DC,Delhi Capitals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_KK_NAIR,KK Nair,DC,Delhi Capitals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_SAMEER_RIZVI,Sameer Rizvi,DC,Delhi Capitals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_MOHIT_SHARMA,Mohit Sharma,DC,Delhi Capitals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_D_FERREIRA,D Ferreira,DC,Delhi Capitals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_DG_NALKANDE,DG Nalkande,DC,Delhi Capitals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_DUSHMANTHA_CHAMEERA,Dushmantha Chameera,DC,Delhi Capitals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_VIPRAJ_NIGAM,Vipraj Nigam,DC,Delhi Capitals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_PRABHSIMRAN_SINGH,Prabhsimran Singh,PBKS,Punjab Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_SHREYAS_IYER,Shreyas Iyer,PBKS,Punjab Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_SHASHANK_SINGH,Shashank Singh,PBKS,Punjab Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_GLENN_MAXWELL,Glenn Maxwell,PBKS,Punjab Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_MARCUS_STOINIS,Marcus Stoinis,PBKS,Punjab Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_NEHAL_WADHERA,Nehal Wadhera,PBKS,Punjab Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_AZMATULLAH_OMARZAI,Azmatullah Omarzai,PBKS,Punjab Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_MARCO_JANSEN,Marco Jansen,PBKS,Punjab Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_ARSHDEEP_SINGH,Arshdeep Singh,PBKS,Punjab Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_YUZVENDRA_CHAHAL,Yuzvendra Chahal,PBKS,Punjab Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_LOCKIE_FERGUSON,Lockie Ferguson,PBKS,Punjab Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_XAVIER_BARTLETT,Xavier Bartlett,PBKS,Punjab Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_HARPREET_BRAR,Harpreet Brar,PBKS,Punjab Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_VYSHAK_VIJAYKUMAR,Vyshak Vijaykumar,PBKS,Punjab Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_YASH_THAKUR,Yash Thakur,PBKS,Punjab Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_JOSH_INGLIS,Josh Inglis,PBKS,Punjab Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_VISHNU_VINOD,Vishnu Vinod,PBKS,Punjab Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_HARPREET_SINGH,Harpreet Singh,PBKS,Punjab Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_AARON_HARDIE,Aaron Hardie,PBKS,Punjab Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_KULWANT_KHEJROLIYA,Kulwant Khejroliya,PBKS,Punjab Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_PRAVIN_DUBEY,Pravin Dubey,PBKS,Punjab Kings,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_YASHASVI_JAISWAL,Yashasvi Jaiswal,RR,Rajasthan Royals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_NITISH_RANA,Nitish Rana,RR,Rajasthan Royals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_RIYAN_PARAG,Riyan Parag,RR,Rajasthan Royals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_DHRUV_JUREL,Dhruv Jurel,RR,Rajasthan Royals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_SHIMRON_HETMYER,Shimron Hetmyer,RR,Rajasthan Royals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_WANINDU_HASARANGA,Wanindu Hasaranga,RR,Rajasthan Royals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_JOFRA_ARCHER,Jofra Archer,RR,Rajasthan Royals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_MAHEESH_THEEKSHANA,Maheesh Theekshana,RR,Rajasthan Royals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_SANDEEP_SHARMA,Sandeep Sharma,RR,Rajasthan Royals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_TUSHAR_DESHPANDE,Tushar Deshpande,RR,Rajasthan Royals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_FAZALHAQ_FAROOQI,Fazalhaq Farooqi,RR,Rajasthan Royals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_SHUBHAM_DUBEY,Shubham Dubey,RR,Rajasthan Royals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_KUMAR_KARTIKEYA,Kumar Kartikeya,RR,Rajasthan Royals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_AKASH_MADHWAL,Akash Madhwal,RR,Rajasthan Royals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_KUNAL_SINGH_RATHORE,Kunal Singh Rathore,RR,Rajasthan Royals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_VAIBHAV_SURYAVANSHI,Vaibhav Suryavanshi,RR,Rajasthan Royals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_ASHOK_SHARMA,Ashok Sharma,RR,Rajasthan Royals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_YUDHVIR_SINGH_CHARAK,Yudhvir Singh Charak,RR,Rajasthan Royals,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_RAVINDRA_JADEJA,Ravindra Jadeja,RR,Rajasthan Royals,2026,2026-01-01,2026-12-31,trade,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_SAM_CURRAN,Sam Curran,RR,Rajasthan Royals,2026,2026-01-01,2026-12-31,trade,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_AIDEN_MARKRAM,Aiden Markram,LSG,Lucknow Super Giants,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_MITCHELL_MARSH,Mitchell Marsh,LSG,Lucknow Super Giants,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_RISHABH_PANT,Rishabh Pant,LSG,Lucknow Super Giants,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_NICHOLAS_POORAN,Nicholas Pooran,LSG,Lucknow Super Giants,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_AYUSH_BADONI,Ayush Badoni,LSG,Lucknow Super Giants,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_DAVID_MILLER,David Miller,LSG,Lucknow Super Giants,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_ABDUL_SAMAD,Abdul Samad,LSG,Lucknow Super Giants,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_SHAHBAZ_AHMED,Shahbaz Ahmed,LSG,Lucknow Super Giants,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_RAVI_BISHNOI,Ravi Bishnoi,LSG,Lucknow Super Giants,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_AVESH_KHAN,Avesh Khan,LSG,Lucknow Super Giants,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_AKASH_DEEP,Akash Deep,LSG,Lucknow Super Giants,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_MOHSIN_KHAN,Mohsin Khan,LSG,Lucknow Super Giants,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_MAYANK_YADAV,Mayank Yadav,LSG,Lucknow Super Giants,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_SN_THAKUR,SN Thakur,LSG,Lucknow Super Giants,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_SHAMAR_JOSEPH,Shamar Joseph,LSG,Lucknow Super Giants,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_MATTHEW_BREETZKE,Matthew Breetzke,LSG,Lucknow Super Giants,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_ARSHIN_KULKARNI,Arshin Kulkarni,LSG,Lucknow Super Giants,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_M_SIDDHARTH,M Siddharth,LSG,Lucknow Super Giants,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_DIGVESH_RATHI,Digvesh Rathi,LSG,Lucknow Super Giants,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_ARYAN_JUYAL,Aryan Juyal,LSG,Lucknow Super Giants,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_PRINCE_YADAV,Prince Yadav,LSG,Lucknow Super Giants,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_SHUBMAN_GILL,Shubman Gill,GT,Gujarat Titans,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_JOS_BUTTLER,Jos Buttler,GT,Gujarat Titans,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_SAI_SUDHARSAN,B Sai Sudharsan,GT,Gujarat Titans,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_SHAHRUKH_KHAN,M Shahrukh Khan,GT,Gujarat Titans,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_GLENN_PHILLIPS,Glenn Phillips,GT,Gujarat Titans,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_WASHINGTON_SUNDAR,Washington Sundar,GT,Gujarat Titans,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_RAHUL_TEWATIA,Rahul Tewatia,GT,Gujarat Titans,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_RASHID_KHAN,Rashid Khan,GT,Gujarat Titans,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_KAGISO_RABADA,Kagiso Rabada,GT,Gujarat Titans,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_MOHAMMED_SIRAJ,Mohammed Siraj,GT,Gujarat Titans,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_R_SAI_KISHORE,R Sai Kishore,GT,Gujarat Titans,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_GERALD_COETZEE,Gerald Coetzee,GT,Gujarat Titans,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_ISHANT_SHARMA,Ishant Sharma,GT,Gujarat Titans,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_MAHIPAL_LOMROR,Mahipal Lomror,GT,Gujarat Titans,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_NISHANT_SINDHU,Nishant Sindhu,GT,Gujarat Titans,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_ARSHAD_KHAN,Arshad Khan,GT,Gujarat Titans,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_GURNOOR_BRAR,Gurnoor Brar,GT,Gujarat Titans,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_KUMAR_KUSHAGRA,Kumar Kushagra,GT,Gujarat Titans,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_KARIM_JANAT,Karim Janat,GT,Gujarat Titans,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_A_RAWAT,A Rawat,GT,Gujarat Titans,2026,2026-01-01,2026-12-31,auction_purchase,2025 auction squads + IPL trade announcement (15 Nov 2025) and 2026 auction moves in TRANSFERS_2026,2025-11-15,partial
+P_RUTURAJ_GAIKWAD,Ruturaj Gaikwad,CSK,Chennai Super Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_DEVON_CONWAY,Devon Conway,CSK,Chennai Super Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_R_RAVINDRA,R Ravindra,CSK,Chennai Super Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_SHIVAM_DUBE,Shivam Dube,CSK,Chennai Super Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_DJ_HOODA,DJ Hooda,CSK,Chennai Super Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_RAVINDRA_JADEJA,Ravindra Jadeja,CSK,Chennai Super Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_MS_DHONI,MS Dhoni,CSK,Chennai Super Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_SAM_CURRAN,Sam Curran,CSK,Chennai Super Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_RAVICHANDRAN_ASHWIN,Ravichandran Ashwin,CSK,Chennai Super Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_NOOR_AHMAD,Noor Ahmad,CSK,Chennai Super Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_MATHEESHA_PATHIRANA,Matheesha Pathirana,CSK,Chennai Super Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_RA_TRIPATHI,RA Tripathi,CSK,Chennai Super Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_KK_AHMED,KK Ahmed,CSK,Chennai Super Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_V_SHANKAR,V Shankar,CSK,Chennai Super Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_M_CHOUDHARY,M Choudhary,CSK,Chennai Super Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_A_KAMBOJ,A Kamboj,CSK,Chennai Super Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_N_ELLIS,N Ellis,CSK,Chennai Super Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_S_GOPAL,S Gopal,CSK,Chennai Super Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_KAMLESH_NAGARKOTI,Kamlesh Nagarkoti,CSK,Chennai Super Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_SHAIK_RASHEED,Shaik Rasheed,CSK,Chennai Super Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_GURJAPNEET_SINGH,Gurjapneet Singh,CSK,Chennai Super Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_JAMIE_OVERTON,Jamie Overton,CSK,Chennai Super Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_ROHIT_SHARMA,Rohit Sharma,MI,Mumbai Indians,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_WILL_JACKS,Will Jacks,MI,Mumbai Indians,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_TILAK_VARMA,Tilak Varma,MI,Mumbai Indians,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_SURYAKUMAR_YADAV,Suryakumar Yadav,MI,Mumbai Indians,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_HARDIK_PANDYA,Hardik Pandya,MI,Mumbai Indians,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_NAMAN_DHIR,Naman Dhir,MI,Mumbai Indians,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_ROBIN_MINZ,Robin Minz,MI,Mumbai Indians,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_MITCHELL_SANTNER,Mitchell Santner,MI,Mumbai Indians,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_DEEPAK_CHAHAR,Deepak Chahar,MI,Mumbai Indians,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_TRENT_BOULT,Trent Boult,MI,Mumbai Indians,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_JASPRIT_BUMRAH,Jasprit Bumrah,MI,Mumbai Indians,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_KARN_SHARMA,Karn Sharma,MI,Mumbai Indians,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_RJW_TOPLEY,RJW Topley,MI,Mumbai Indians,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_ARJUN_TENDULKAR,Arjun Tendulkar,MI,Mumbai Indians,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_ASHWANI_KUMAR,Ashwani Kumar,MI,Mumbai Indians,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_LIZAAD_WILLIAMS,Lizaad Williams,MI,Mumbai Indians,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_CORBIN_BOSCH,Corbin Bosch,MI,Mumbai Indians,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_RAJ_ANGAD_BAWA,Raj Angad Bawa,MI,Mumbai Indians,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_RYAN_RICKELTON,Ryan Rickelton,MI,Mumbai Indians,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_BEVON_JACOBS,Bevon Jacobs,MI,Mumbai Indians,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_VIRAT_KOHLI,Virat Kohli,RCB,Royal Challengers Bengaluru,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_PHIL_SALT,Phil Salt,RCB,Royal Challengers Bengaluru,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_RAJAT_PATIDAR,Rajat Patidar,RCB,Royal Challengers Bengaluru,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_LIAM_LIVINGSTONE,Liam Livingstone,RCB,Royal Challengers Bengaluru,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_JITESH_SHARMA,Jitesh Sharma,RCB,Royal Challengers Bengaluru,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_TIM_DAVID,Tim David,RCB,Royal Challengers Bengaluru,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_KRUNAL_PANDYA,Krunal Pandya,RCB,Royal Challengers Bengaluru,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_BHUVNESHWAR_KUMAR,Bhuvneshwar Kumar,RCB,Royal Challengers Bengaluru,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_SWAPNIL_SINGH,Swapnil Singh,RCB,Royal Challengers Bengaluru,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_JOSH_HAZLEWOOD,Josh Hazlewood,RCB,Royal Challengers Bengaluru,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_YASH_DAYAL,Yash Dayal,RCB,Royal Challengers Bengaluru,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_DEVDUTT_PADIKKAL,Devdutt Padikkal,RCB,Royal Challengers Bengaluru,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_RASIKH_SALAM,Rasikh Salam,RCB,Royal Challengers Bengaluru,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_SUYASH_SHARMA,Suyash Sharma,RCB,Royal Challengers Bengaluru,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_LUNGI_NGIDI,Lungi Ngidi,RCB,Royal Challengers Bengaluru,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_NUWAN_THUSHARA,Nuwan Thushara,RCB,Royal Challengers Bengaluru,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_JACOB_BETHELL,Jacob Bethell,RCB,Royal Challengers Bengaluru,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_MANOJ_BHANDAGE,Manoj Bhandage,RCB,Royal Challengers Bengaluru,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_SWASTIK_CHHIKARA,Swastik Chhikara,RCB,Royal Challengers Bengaluru,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_ROMARIO_SHEPHERD,Romario Shepherd,RCB,Royal Challengers Bengaluru,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_ABHINANDAN_SINGH,Abhinandan Singh,RCB,Royal Challengers Bengaluru,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_MOHIT_RATHEE,Mohit Rathee,RCB,Royal Challengers Bengaluru,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_QUINTON_DE_KOCK,Quinton de Kock,KKR,Kolkata Knight Riders,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_SUNIL_NARINE,Sunil Narine,KKR,Kolkata Knight Riders,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_AJINKYA_RAHANE,Ajinkya Rahane,KKR,Kolkata Knight Riders,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_VENKATESH_IYER,Venkatesh Iyer,KKR,Kolkata Knight Riders,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_RINKU_SINGH,Rinku Singh,KKR,Kolkata Knight Riders,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_ANDRE_RUSSELL,Andre Russell,KKR,Kolkata Knight Riders,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_RAMANDEEP_SINGH,Ramandeep Singh,KKR,Kolkata Knight Riders,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_AS_ROY,AS Roy,KKR,Kolkata Knight Riders,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_HARSHIT_RANA,Harshit Rana,KKR,Kolkata Knight Riders,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_ANRICH_NORTJE,Anrich Nortje,KKR,Kolkata Knight Riders,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_VARUN_CHAKRAVARTHY,Varun Chakravarthy,KKR,Kolkata Knight Riders,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_RAHMANULLAH_GURBAZ,Rahmanullah Gurbaz,KKR,Kolkata Knight Riders,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_VG_ARORA,VG Arora,KKR,Kolkata Knight Riders,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_M_MARKANDE,M Markande,KKR,Kolkata Knight Riders,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_R_POWELL,R Powell,KKR,Kolkata Knight Riders,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_MK_PANDEY,MK Pandey,KKR,Kolkata Knight Riders,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_MOEEN_ALI,Moeen Ali,KKR,Kolkata Knight Riders,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_UMRAN_MALIK,Umran Malik,KKR,Kolkata Knight Riders,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_SPENCER_JOHNSON,Spencer Johnson,KKR,Kolkata Knight Riders,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_A_RAGHUVANSHI,A Raghuvanshi,KKR,Kolkata Knight Riders,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_LALLU_YADAV,Lallu Yadav,KKR,Kolkata Knight Riders,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_TRAVIS_HEAD,Travis Head,SRH,Sunrisers Hyderabad,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_ABHISHEK_SHARMA,Abhishek Sharma,SRH,Sunrisers Hyderabad,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_ISHAN_KISHAN,Ishan Kishan,SRH,Sunrisers Hyderabad,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_NITISH_KUMAR_REDDY,Nitish Kumar Reddy,SRH,Sunrisers Hyderabad,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_HEINRICH_KLAASEN,Heinrich Klaasen,SRH,Sunrisers Hyderabad,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_ABHINAV_MANOHAR,Abhinav Manohar,SRH,Sunrisers Hyderabad,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_PAT_CUMMINS,Pat Cummins,SRH,Sunrisers Hyderabad,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_HARSHAL_PATEL,Harshal Patel,SRH,Sunrisers Hyderabad,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_MOHAMMAD_SHAMI,Mohammad Shami,SRH,Sunrisers Hyderabad,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_RAHUL_CHAHAR,Rahul Chahar,SRH,Sunrisers Hyderabad,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_ADAM_ZAMPA,Adam Zampa,SRH,Sunrisers Hyderabad,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_ATHARVA_TAIDE,Atharva Taide,SRH,Sunrisers Hyderabad,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_JAYDEV_UNADKAT,Jaydev Unadkat,SRH,Sunrisers Hyderabad,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_SIMARJEET_SINGH,Simarjeet Singh,SRH,Sunrisers Hyderabad,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_SACHIN_BABY,Sachin Baby,SRH,Sunrisers Hyderabad,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_BRYCE_STREET,Bryce Street,SRH,Sunrisers Hyderabad,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_ZEESHAN_ANSARI,Zeeshan Ansari,SRH,Sunrisers Hyderabad,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_WIAAN_MULDER,Wiaan Mulder,SRH,Sunrisers Hyderabad,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_KL_RAHUL,KL Rahul,DC,Delhi Capitals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_JAKE_FRASER_MCGURK,Jake Fraser-McGurk,DC,Delhi Capitals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_ABISHEK_POREL,Abishek Porel,DC,Delhi Capitals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_FAF_DU_PLESSIS,Faf du Plessis,DC,Delhi Capitals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_TRISTAN_STUBBS,Tristan Stubbs,DC,Delhi Capitals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_AXAR_PATEL,Axar Patel,DC,Delhi Capitals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_ASHUTOSH_SHARMA,Ashutosh Sharma,DC,Delhi Capitals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_MITCHELL_STARC,Mitchell Starc,DC,Delhi Capitals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_KULDEEP_YADAV,Kuldeep Yadav,DC,Delhi Capitals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_MUKESH_KUMAR,Mukesh Kumar,DC,Delhi Capitals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_T_NATARAJAN,T Natarajan,DC,Delhi Capitals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_HARRY_BROOK,Harry Brook,DC,Delhi Capitals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_KK_NAIR,KK Nair,DC,Delhi Capitals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_SAMEER_RIZVI,Sameer Rizvi,DC,Delhi Capitals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_MOHIT_SHARMA,Mohit Sharma,DC,Delhi Capitals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_D_FERREIRA,D Ferreira,DC,Delhi Capitals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_DG_NALKANDE,DG Nalkande,DC,Delhi Capitals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_DUSHMANTHA_CHAMEERA,Dushmantha Chameera,DC,Delhi Capitals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_VIPRAJ_NIGAM,Vipraj Nigam,DC,Delhi Capitals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_PRABHSIMRAN_SINGH,Prabhsimran Singh,PBKS,Punjab Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_SHREYAS_IYER,Shreyas Iyer,PBKS,Punjab Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_SHASHANK_SINGH,Shashank Singh,PBKS,Punjab Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_GLENN_MAXWELL,Glenn Maxwell,PBKS,Punjab Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_MARCUS_STOINIS,Marcus Stoinis,PBKS,Punjab Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_NEHAL_WADHERA,Nehal Wadhera,PBKS,Punjab Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_AZMATULLAH_OMARZAI,Azmatullah Omarzai,PBKS,Punjab Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_MARCO_JANSEN,Marco Jansen,PBKS,Punjab Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_ARSHDEEP_SINGH,Arshdeep Singh,PBKS,Punjab Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_YUZVENDRA_CHAHAL,Yuzvendra Chahal,PBKS,Punjab Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_LOCKIE_FERGUSON,Lockie Ferguson,PBKS,Punjab Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_XAVIER_BARTLETT,Xavier Bartlett,PBKS,Punjab Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_HARPREET_BRAR,Harpreet Brar,PBKS,Punjab Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_VYSHAK_VIJAYKUMAR,Vyshak Vijaykumar,PBKS,Punjab Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_YASH_THAKUR,Yash Thakur,PBKS,Punjab Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_JOSH_INGLIS,Josh Inglis,PBKS,Punjab Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_VISHNU_VINOD,Vishnu Vinod,PBKS,Punjab Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_HARPREET_SINGH,Harpreet Singh,PBKS,Punjab Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_AARON_HARDIE,Aaron Hardie,PBKS,Punjab Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_KULWANT_KHEJROLIYA,Kulwant Khejroliya,PBKS,Punjab Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_PRAVIN_DUBEY,Pravin Dubey,PBKS,Punjab Kings,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_YASHASVI_JAISWAL,Yashasvi Jaiswal,RR,Rajasthan Royals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_SANJU_SAMSON,Sanju Samson,RR,Rajasthan Royals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_NITISH_RANA,Nitish Rana,RR,Rajasthan Royals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_RIYAN_PARAG,Riyan Parag,RR,Rajasthan Royals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_DHRUV_JUREL,Dhruv Jurel,RR,Rajasthan Royals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_SHIMRON_HETMYER,Shimron Hetmyer,RR,Rajasthan Royals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_WANINDU_HASARANGA,Wanindu Hasaranga,RR,Rajasthan Royals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_JOFRA_ARCHER,Jofra Archer,RR,Rajasthan Royals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_MAHEESH_THEEKSHANA,Maheesh Theekshana,RR,Rajasthan Royals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_SANDEEP_SHARMA,Sandeep Sharma,RR,Rajasthan Royals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_TUSHAR_DESHPANDE,Tushar Deshpande,RR,Rajasthan Royals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_FAZALHAQ_FAROOQI,Fazalhaq Farooqi,RR,Rajasthan Royals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_SHUBHAM_DUBEY,Shubham Dubey,RR,Rajasthan Royals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_KUMAR_KARTIKEYA,Kumar Kartikeya,RR,Rajasthan Royals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_AKASH_MADHWAL,Akash Madhwal,RR,Rajasthan Royals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_KUNAL_SINGH_RATHORE,Kunal Singh Rathore,RR,Rajasthan Royals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_VAIBHAV_SURYAVANSHI,Vaibhav Suryavanshi,RR,Rajasthan Royals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_ASHOK_SHARMA,Ashok Sharma,RR,Rajasthan Royals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_YUDHVIR_SINGH_CHARAK,Yudhvir Singh Charak,RR,Rajasthan Royals,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_AIDEN_MARKRAM,Aiden Markram,LSG,Lucknow Super Giants,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_MITCHELL_MARSH,Mitchell Marsh,LSG,Lucknow Super Giants,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_RISHABH_PANT,Rishabh Pant,LSG,Lucknow Super Giants,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_NICHOLAS_POORAN,Nicholas Pooran,LSG,Lucknow Super Giants,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_AYUSH_BADONI,Ayush Badoni,LSG,Lucknow Super Giants,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_DAVID_MILLER,David Miller,LSG,Lucknow Super Giants,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_ABDUL_SAMAD,Abdul Samad,LSG,Lucknow Super Giants,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_SHAHBAZ_AHMED,Shahbaz Ahmed,LSG,Lucknow Super Giants,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_RAVI_BISHNOI,Ravi Bishnoi,LSG,Lucknow Super Giants,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_AVESH_KHAN,Avesh Khan,LSG,Lucknow Super Giants,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_AKASH_DEEP,Akash Deep,LSG,Lucknow Super Giants,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_MOHSIN_KHAN,Mohsin Khan,LSG,Lucknow Super Giants,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_MAYANK_YADAV,Mayank Yadav,LSG,Lucknow Super Giants,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_SN_THAKUR,SN Thakur,LSG,Lucknow Super Giants,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_SHAMAR_JOSEPH,Shamar Joseph,LSG,Lucknow Super Giants,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_MATTHEW_BREETZKE,Matthew Breetzke,LSG,Lucknow Super Giants,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_ARSHIN_KULKARNI,Arshin Kulkarni,LSG,Lucknow Super Giants,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_M_SIDDHARTH,M Siddharth,LSG,Lucknow Super Giants,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_DIGVESH_RATHI,Digvesh Rathi,LSG,Lucknow Super Giants,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_ARYAN_JUYAL,Aryan Juyal,LSG,Lucknow Super Giants,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_PRINCE_YADAV,Prince Yadav,LSG,Lucknow Super Giants,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_SHUBMAN_GILL,Shubman Gill,GT,Gujarat Titans,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_JOS_BUTTLER,Jos Buttler,GT,Gujarat Titans,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_SAI_SUDHARSAN,B Sai Sudharsan,GT,Gujarat Titans,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_SHAHRUKH_KHAN,M Shahrukh Khan,GT,Gujarat Titans,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_GLENN_PHILLIPS,Glenn Phillips,GT,Gujarat Titans,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_WASHINGTON_SUNDAR,Washington Sundar,GT,Gujarat Titans,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_RAHUL_TEWATIA,Rahul Tewatia,GT,Gujarat Titans,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_RASHID_KHAN,Rashid Khan,GT,Gujarat Titans,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_KAGISO_RABADA,Kagiso Rabada,GT,Gujarat Titans,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_MOHAMMED_SIRAJ,Mohammed Siraj,GT,Gujarat Titans,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_R_SAI_KISHORE,R Sai Kishore,GT,Gujarat Titans,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_GERALD_COETZEE,Gerald Coetzee,GT,Gujarat Titans,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_ISHANT_SHARMA,Ishant Sharma,GT,Gujarat Titans,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_MAHIPAL_LOMROR,Mahipal Lomror,GT,Gujarat Titans,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_NISHANT_SINDHU,Nishant Sindhu,GT,Gujarat Titans,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_ARSHAD_KHAN,Arshad Khan,GT,Gujarat Titans,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_GURNOOR_BRAR,Gurnoor Brar,GT,Gujarat Titans,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_KUMAR_KUSHAGRA,Kumar Kushagra,GT,Gujarat Titans,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_KARIM_JANAT,Karim Janat,GT,Gujarat Titans,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_A_RAWAT,A Rawat,GT,Gujarat Titans,2025,2025-01-01,2025-12-31,auction_purchase,"BCCI Official IPL Player Auction (Jeddah, Nov 2024) + Confirmed Retentions",2024-11-25,verified
+P_VIRAT_KOHLI,Virat Kohli,RCB,Royal Challengers Bengaluru,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_FAF_DU_PLESSIS,Faf du Plessis,RCB,Royal Challengers Bengaluru,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_RAJAT_PATIDAR,Rajat Patidar,RCB,Royal Challengers Bengaluru,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_GLENN_MAXWELL,Glenn Maxwell,RCB,Royal Challengers Bengaluru,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_C_GREEN,C Green,RCB,Royal Challengers Bengaluru,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_KD_KARTHIK,KD Karthik,RCB,Royal Challengers Bengaluru,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_MAHIPAL_LOMROR,Mahipal Lomror,RCB,Royal Challengers Bengaluru,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_SWAPNIL_SINGH,Swapnil Singh,RCB,Royal Challengers Bengaluru,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_KARN_SHARMA,Karn Sharma,RCB,Royal Challengers Bengaluru,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_MOHAMMED_SIRAJ,Mohammed Siraj,RCB,Royal Challengers Bengaluru,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_YASH_DAYAL,Yash Dayal,RCB,Royal Challengers Bengaluru,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_LOCKIE_FERGUSON,Lockie Ferguson,RCB,Royal Challengers Bengaluru,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_AS_JOSEPH,AS Joseph,RCB,Royal Challengers Bengaluru,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_RJW_TOPLEY,RJW Topley,RCB,Royal Challengers Bengaluru,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_VYSHAK_VIJAYKUMAR,Vyshak Vijaykumar,RCB,Royal Challengers Bengaluru,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_MANOJ_BHANDAGE,Manoj Bhandage,RCB,Royal Challengers Bengaluru,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_HIMANSHU_SHARMA,Himanshu Sharma,RCB,Royal Challengers Bengaluru,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_SUYASH_PRABHUDESSAI,Suyash Prabhudessai,RCB,Royal Challengers Bengaluru,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_ANUJ_RAWAT,Anuj Rawat,RCB,Royal Challengers Bengaluru,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_SHUBMAN_GILL,Shubman Gill,GT,Gujarat Titans,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_WP_SAHA,WP Saha,GT,Gujarat Titans,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_SAI_SUDHARSAN,B Sai Sudharsan,GT,Gujarat Titans,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_DAVID_MILLER,David Miller,GT,Gujarat Titans,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_ABHINAV_MANOHAR,Abhinav Manohar,GT,Gujarat Titans,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_RAHUL_TEWATIA,Rahul Tewatia,GT,Gujarat Titans,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_SHAHRUKH_KHAN,M Shahrukh Khan,GT,Gujarat Titans,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_RASHID_KHAN,Rashid Khan,GT,Gujarat Titans,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_NOOR_AHMAD,Noor Ahmad,GT,Gujarat Titans,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_MOHIT_SHARMA,Mohit Sharma,GT,Gujarat Titans,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_UT_YADAV,UT Yadav,GT,Gujarat Titans,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_SPENCER_JOHNSON,Spencer Johnson,GT,Gujarat Titans,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_SANDIP_WARRIER,Sandip Warrier,GT,Gujarat Titans,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_J_LITTLE,J Little,GT,Gujarat Titans,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_BR_SHARATH,BR Sharath,GT,Gujarat Titans,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_MS_WADE,MS Wade,GT,Gujarat Titans,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_RUTURAJ_GAIKWAD,Ruturaj Gaikwad,CSK,Chennai Super Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_R_RAVINDRA,R Ravindra,CSK,Chennai Super Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_AJINKYA_RAHANE,Ajinkya Rahane,CSK,Chennai Super Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_SHIVAM_DUBE,Shivam Dube,CSK,Chennai Super Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_DJ_MITCHELL,DJ Mitchell,CSK,Chennai Super Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_RAVINDRA_JADEJA,Ravindra Jadeja,CSK,Chennai Super Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_MS_DHONI,MS Dhoni,CSK,Chennai Super Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_MM_ALI,MM Ali,CSK,Chennai Super Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_SN_THAKUR,SN Thakur,CSK,Chennai Super Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_TUSHAR_DESHPANDE,Tushar Deshpande,CSK,Chennai Super Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_MATHEESHA_PATHIRANA,Matheesha Pathirana,CSK,Chennai Super Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_DEEPAK_CHAHAR,Deepak Chahar,CSK,Chennai Super Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_MUSTAFIZUR_RAHMAN,Mustafizur Rahman,CSK,Chennai Super Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_SIMARJEET_SINGH,Simarjeet Singh,CSK,Chennai Super Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_RS_HANGARGEKAR,RS Hangargekar,CSK,Chennai Super Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_SAMEER_RIZVI,Sameer Rizvi,CSK,Chennai Super Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_SHAIK_RASHEED,Shaik Rasheed,CSK,Chennai Super Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_JAKE_FRASER_MCGURK,Jake Fraser-McGurk,DC,Delhi Capitals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_ABISHEK_POREL,Abishek Porel,DC,Delhi Capitals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_SD_HOPE,SD Hope,DC,Delhi Capitals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_RISHABH_PANT,Rishabh Pant,DC,Delhi Capitals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_TRISTAN_STUBBS,Tristan Stubbs,DC,Delhi Capitals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_AXAR_PATEL,Axar Patel,DC,Delhi Capitals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_KUMAR_KUSHAGRA,Kumar Kushagra,DC,Delhi Capitals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_KULDEEP_YADAV,Kuldeep Yadav,DC,Delhi Capitals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_RASIKH_SALAM,Rasikh Salam,DC,Delhi Capitals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_MUKESH_KUMAR,Mukesh Kumar,DC,Delhi Capitals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_KK_AHMED,KK Ahmed,DC,Delhi Capitals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_DA_WARNER,DA Warner,DC,Delhi Capitals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_ISHANT_SHARMA,Ishant Sharma,DC,Delhi Capitals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_ANRICH_NORTJE,Anrich Nortje,DC,Delhi Capitals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_LALIT_YADAV,Lalit Yadav,DC,Delhi Capitals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_P_DUBEY,P Dubey,DC,Delhi Capitals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_SUMIT_KUMAR,Sumit Kumar,DC,Delhi Capitals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_PHIL_SALT,Phil Salt,KKR,Kolkata Knight Riders,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_SUNIL_NARINE,Sunil Narine,KKR,Kolkata Knight Riders,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_VENKATESH_IYER,Venkatesh Iyer,KKR,Kolkata Knight Riders,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_SHREYAS_IYER,Shreyas Iyer,KKR,Kolkata Knight Riders,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_ANDRE_RUSSELL,Andre Russell,KKR,Kolkata Knight Riders,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_RINKU_SINGH,Rinku Singh,KKR,Kolkata Knight Riders,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_RAMANDEEP_SINGH,Ramandeep Singh,KKR,Kolkata Knight Riders,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_MITCHELL_STARC,Mitchell Starc,KKR,Kolkata Knight Riders,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_HARSHIT_RANA,Harshit Rana,KKR,Kolkata Knight Riders,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_VG_ARORA,VG Arora,KKR,Kolkata Knight Riders,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_VARUN_CHAKRAVARTHY,Varun Chakravarthy,KKR,Kolkata Knight Riders,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_RAHMANULLAH_GURBAZ,Rahmanullah Gurbaz,KKR,Kolkata Knight Riders,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_AS_ROY,AS Roy,KKR,Kolkata Knight Riders,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_SE_RUTHERFORD,SE Rutherford,KKR,Kolkata Knight Riders,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_SUYASH_SHARMA,Suyash Sharma,KKR,Kolkata Knight Riders,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_SAKIB_HUSSAIN,Sakib Hussain,KKR,Kolkata Knight Riders,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_KS_BHARAT,KS Bharat,KKR,Kolkata Knight Riders,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_KL_RAHUL,KL Rahul,LSG,Lucknow Super Giants,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_QUINTON_DE_KOCK,Quinton de Kock,LSG,Lucknow Super Giants,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_MARCUS_STOINIS,Marcus Stoinis,LSG,Lucknow Super Giants,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_NICHOLAS_POORAN,Nicholas Pooran,LSG,Lucknow Super Giants,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_DJ_HOODA,DJ Hooda,LSG,Lucknow Super Giants,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_AYUSH_BADONI,Ayush Badoni,LSG,Lucknow Super Giants,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_KRUNAL_PANDYA,Krunal Pandya,LSG,Lucknow Super Giants,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_RAVI_BISHNOI,Ravi Bishnoi,LSG,Lucknow Super Giants,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_NAVEENULHAQ,Naveen-ul-Haq,LSG,Lucknow Super Giants,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_MOHSIN_KHAN,Mohsin Khan,LSG,Lucknow Super Giants,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_YASH_THAKUR,Yash Thakur,LSG,Lucknow Super Giants,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_MAYANK_YADAV,Mayank Yadav,LSG,Lucknow Super Giants,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_DEVDUTT_PADIKKAL,Devdutt Padikkal,LSG,Lucknow Super Giants,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_SHAMAR_JOSEPH,Shamar Joseph,LSG,Lucknow Super Giants,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_M_SIDDHARTH,M Siddharth,LSG,Lucknow Super Giants,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_K_GOWTHAM,K Gowtham,LSG,Lucknow Super Giants,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_A_TURNER,A Turner,LSG,Lucknow Super Giants,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_YASHASVI_JAISWAL,Yashasvi Jaiswal,RR,Rajasthan Royals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_JOS_BUTTLER,Jos Buttler,RR,Rajasthan Royals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_SANJU_SAMSON,Sanju Samson,RR,Rajasthan Royals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_RIYAN_PARAG,Riyan Parag,RR,Rajasthan Royals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_DHRUV_JUREL,Dhruv Jurel,RR,Rajasthan Royals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_SHIMRON_HETMYER,Shimron Hetmyer,RR,Rajasthan Royals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_R_POWELL,R Powell,RR,Rajasthan Royals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_RAVICHANDRAN_ASHWIN,Ravichandran Ashwin,RR,Rajasthan Royals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_TRENT_BOULT,Trent Boult,RR,Rajasthan Royals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_AVESH_KHAN,Avesh Khan,RR,Rajasthan Royals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_YUZVENDRA_CHAHAL,Yuzvendra Chahal,RR,Rajasthan Royals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_SANDEEP_SHARMA,Sandeep Sharma,RR,Rajasthan Royals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_N_BURGER,N Burger,RR,Rajasthan Royals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_TK_CADMORE,TK Cadmore,RR,Rajasthan Royals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_SHUBHAM_DUBEY,Shubham Dubey,RR,Rajasthan Royals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_NAVDEEP_SAINI,Navdeep Saini,RR,Rajasthan Royals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_KUNAL_RATHORE,Kunal Rathore,RR,Rajasthan Royals,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_ROHIT_SHARMA,Rohit Sharma,MI,Mumbai Indians,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_ISHAN_KISHAN,Ishan Kishan,MI,Mumbai Indians,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_SURYAKUMAR_YADAV,Suryakumar Yadav,MI,Mumbai Indians,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_TILAK_VARMA,Tilak Varma,MI,Mumbai Indians,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_HARDIK_PANDYA,Hardik Pandya,MI,Mumbai Indians,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_TIM_DAVID,Tim David,MI,Mumbai Indians,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_NEHAL_WADHERA,Nehal Wadhera,MI,Mumbai Indians,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_NAMAN_DHIR,Naman Dhir,MI,Mumbai Indians,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_GERALD_COETZEE,Gerald Coetzee,MI,Mumbai Indians,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_PP_CHAWLA,PP Chawla,MI,Mumbai Indians,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_JASPRIT_BUMRAH,Jasprit Bumrah,MI,Mumbai Indians,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_AKASH_MADHWAL,Akash Madhwal,MI,Mumbai Indians,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_L_WOOD,L Wood,MI,Mumbai Indians,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_K_KARTIKEYA,K Kartikeya,MI,Mumbai Indians,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_ROMARIO_SHEPHERD,Romario Shepherd,MI,Mumbai Indians,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_KW_WOOD,KW Wood,MI,Mumbai Indians,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_SHAMS_MULANI,Shams Mulani,MI,Mumbai Indians,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_PRABHSIMRAN_SINGH,Prabhsimran Singh,PBKS,Punjab Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_JM_BAIRSTOW,JM Bairstow,PBKS,Punjab Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_RR_ROSSOUW,RR Rossouw,PBKS,Punjab Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_SAM_CURRAN,Sam Curran,PBKS,Punjab Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_JITESH_SHARMA,Jitesh Sharma,PBKS,Punjab Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_SHASHANK_SINGH,Shashank Singh,PBKS,Punjab Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_ASHUTOSH_SHARMA,Ashutosh Sharma,PBKS,Punjab Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_HARPREET_BRAR,Harpreet Brar,PBKS,Punjab Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_HARSHAL_PATEL,Harshal Patel,PBKS,Punjab Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_KAGISO_RABADA,Kagiso Rabada,PBKS,Punjab Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_ARSHDEEP_SINGH,Arshdeep Singh,PBKS,Punjab Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_RAHUL_CHAHAR,Rahul Chahar,PBKS,Punjab Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_LIAM_LIVINGSTONE,Liam Livingstone,PBKS,Punjab Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_R_DHAWAN,R Dhawan,PBKS,Punjab Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_VIDWATH_KAVERAPPA,Vidwath Kaverappa,PBKS,Punjab Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_NATHAN_ELLIS,Nathan Ellis,PBKS,Punjab Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_ATHARVA_TAIDE,Atharva Taide,PBKS,Punjab Kings,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_TRAVIS_HEAD,Travis Head,SRH,Sunrisers Hyderabad,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_ABHISHEK_SHARMA,Abhishek Sharma,SRH,Sunrisers Hyderabad,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_RA_TRIPATHI,RA Tripathi,SRH,Sunrisers Hyderabad,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_AIDEN_MARKRAM,Aiden Markram,SRH,Sunrisers Hyderabad,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_HEINRICH_KLAASEN,Heinrich Klaasen,SRH,Sunrisers Hyderabad,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_NITISH_KUMAR_REDDY,Nitish Kumar Reddy,SRH,Sunrisers Hyderabad,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_SHAHBAZ_AHMED,Shahbaz Ahmed,SRH,Sunrisers Hyderabad,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_ABDUL_SAMAD,Abdul Samad,SRH,Sunrisers Hyderabad,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_PAT_CUMMINS,Pat Cummins,SRH,Sunrisers Hyderabad,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_BHUVNESHWAR_KUMAR,Bhuvneshwar Kumar,SRH,Sunrisers Hyderabad,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_T_NATARAJAN,T Natarajan,SRH,Sunrisers Hyderabad,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_MAYANK_AGARWAL,Mayank Agarwal,SRH,Sunrisers Hyderabad,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_UMRAN_MALIK,Umran Malik,SRH,Sunrisers Hyderabad,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_W_HASARANGA,W Hasaranga,SRH,Sunrisers Hyderabad,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_GLENN_PHILLIPS,Glenn Phillips,SRH,Sunrisers Hyderabad,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_J_SUBRAMANYAN,J Subramanyan,SRH,Sunrisers Hyderabad,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified
+P_FAZALHAQ_FAROOQI,Fazalhaq Farooqi,SRH,Sunrisers Hyderabad,2024,2024-01-01,2024-12-31,retained,Official BCCI IPL 2024 Playing Records,2024-05-26,verified

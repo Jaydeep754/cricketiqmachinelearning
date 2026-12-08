@@ -1,0 +1,1240 @@
+{
+  "P_MOHAMMED_SIRAJ": {
+    "player_id": "P_MOHAMMED_SIRAJ",
+    "canonical_name": "Mohammed Siraj",
+    "delivery_code": "Mohammed Siraj",
+    "aliases": [
+      "M Siraj",
+      "Siraj",
+      "Mohammad Siraj"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_RAVINDRA_JADEJA": {
+    "player_id": "P_RAVINDRA_JADEJA",
+    "canonical_name": "Ravindra Jadeja",
+    "delivery_code": "RA Jadeja",
+    "aliases": [
+      "R Jadeja",
+      "Jadeja",
+      "Ravindrasinh Jadeja"
+    ],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_VIRAT_KOHLI": {
+    "player_id": "P_VIRAT_KOHLI",
+    "canonical_name": "Virat Kohli",
+    "delivery_code": "V Kohli",
+    "aliases": [
+      "Kohli",
+      "V. Kohli"
+    ],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_JASPRIT_BUMRAH": {
+    "player_id": "P_JASPRIT_BUMRAH",
+    "canonical_name": "Jasprit Bumrah",
+    "delivery_code": "JJ Bumrah",
+    "aliases": [
+      "J Bumrah",
+      "Bumrah"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_ROHIT_SHARMA": {
+    "player_id": "P_ROHIT_SHARMA",
+    "canonical_name": "Rohit Sharma",
+    "delivery_code": "RG Sharma",
+    "aliases": [
+      "R Sharma",
+      "Rohit"
+    ],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_SURYAKUMAR_YADAV": {
+    "player_id": "P_SURYAKUMAR_YADAV",
+    "canonical_name": "Suryakumar Yadav",
+    "delivery_code": "SA Yadav",
+    "aliases": [
+      "SKY",
+      "Surya Kumar Yadav"
+    ],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_HARDIK_PANDYA": {
+    "player_id": "P_HARDIK_PANDYA",
+    "canonical_name": "Hardik Pandya",
+    "delivery_code": "HH Pandya",
+    "aliases": [
+      "H Pandya"
+    ],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_KRUNAL_PANDYA": {
+    "player_id": "P_KRUNAL_PANDYA",
+    "canonical_name": "Krunal Pandya",
+    "delivery_code": "KH Pandya",
+    "aliases": [
+      "K Pandya"
+    ],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_RUTURAJ_GAIKWAD": {
+    "player_id": "P_RUTURAJ_GAIKWAD",
+    "canonical_name": "Ruturaj Gaikwad",
+    "delivery_code": "RD Gaikwad",
+    "aliases": [
+      "R Gaikwad"
+    ],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_MS_DHONI": {
+    "player_id": "P_MS_DHONI",
+    "canonical_name": "MS Dhoni",
+    "delivery_code": "MS Dhoni",
+    "aliases": [
+      "M S Dhoni",
+      "Dhoni"
+    ],
+    "primary_role": "wk",
+    "verification_status": "verified"
+  },
+  "P_SHIVAM_DUBE": {
+    "player_id": "P_SHIVAM_DUBE",
+    "canonical_name": "Shivam Dube",
+    "delivery_code": "S Dube",
+    "aliases": [
+      "Dube"
+    ],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_RAVICHANDRAN_ASHWIN": {
+    "player_id": "P_RAVICHANDRAN_ASHWIN",
+    "canonical_name": "Ravichandran Ashwin",
+    "delivery_code": "R Ashwin",
+    "aliases": [
+      "Ashwin",
+      "R. Ashwin"
+    ],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_SAM_CURRAN": {
+    "player_id": "P_SAM_CURRAN",
+    "canonical_name": "Sam Curran",
+    "delivery_code": "SM Curran",
+    "aliases": [
+      "S Curran"
+    ],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_DEVON_CONWAY": {
+    "player_id": "P_DEVON_CONWAY",
+    "canonical_name": "Devon Conway",
+    "delivery_code": "DP Conway",
+    "aliases": [
+      "D Conway"
+    ],
+    "primary_role": "wk",
+    "verification_status": "verified"
+  },
+  "P_MATHEESHA_PATHIRANA": {
+    "player_id": "P_MATHEESHA_PATHIRANA",
+    "canonical_name": "Matheesha Pathirana",
+    "delivery_code": "M Pathirana",
+    "aliases": [
+      "Pathirana"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_NOOR_AHMAD": {
+    "player_id": "P_NOOR_AHMAD",
+    "canonical_name": "Noor Ahmad",
+    "delivery_code": "Noor Ahmad",
+    "aliases": [
+      "N Ahmad"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_VENKATESH_IYER": {
+    "player_id": "P_VENKATESH_IYER",
+    "canonical_name": "Venkatesh Iyer",
+    "delivery_code": "VR Iyer",
+    "aliases": [
+      "V Iyer",
+      "Venkatesh R Iyer"
+    ],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_SHREYAS_IYER": {
+    "player_id": "P_SHREYAS_IYER",
+    "canonical_name": "Shreyas Iyer",
+    "delivery_code": "SS Iyer",
+    "aliases": [
+      "S Iyer",
+      "Shreyas S Iyer"
+    ],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_DEEPAK_CHAHAR": {
+    "player_id": "P_DEEPAK_CHAHAR",
+    "canonical_name": "Deepak Chahar",
+    "delivery_code": "DL Chahar",
+    "aliases": [
+      "D Chahar"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_RAHUL_CHAHAR": {
+    "player_id": "P_RAHUL_CHAHAR",
+    "canonical_name": "Rahul Chahar",
+    "delivery_code": "RD Chahar",
+    "aliases": [
+      "R Chahar"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_KARN_SHARMA": {
+    "player_id": "P_KARN_SHARMA",
+    "canonical_name": "Karn Sharma",
+    "delivery_code": "KV Sharma",
+    "aliases": [
+      "K Sharma"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_MOHIT_SHARMA": {
+    "player_id": "P_MOHIT_SHARMA",
+    "canonical_name": "Mohit Sharma",
+    "delivery_code": "MM Sharma",
+    "aliases": [
+      "M Sharma"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_SANDEEP_SHARMA": {
+    "player_id": "P_SANDEEP_SHARMA",
+    "canonical_name": "Sandeep Sharma",
+    "delivery_code": "Sandeep Sharma",
+    "aliases": [
+      "Sandip Sharma"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_JITESH_SHARMA": {
+    "player_id": "P_JITESH_SHARMA",
+    "canonical_name": "Jitesh Sharma",
+    "delivery_code": "JM Sharma",
+    "aliases": [
+      "J Sharma"
+    ],
+    "primary_role": "wk",
+    "verification_status": "verified"
+  },
+  "P_ABHISHEK_SHARMA": {
+    "player_id": "P_ABHISHEK_SHARMA",
+    "canonical_name": "Abhishek Sharma",
+    "delivery_code": "Abhishek Sharma",
+    "aliases": [
+      "A Sharma"
+    ],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_SHASHANK_SINGH": {
+    "player_id": "P_SHASHANK_SINGH",
+    "canonical_name": "Shashank Singh",
+    "delivery_code": "Shashank Singh",
+    "aliases": [
+      "S Singh"
+    ],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_PHIL_SALT": {
+    "player_id": "P_PHIL_SALT",
+    "canonical_name": "Phil Salt",
+    "delivery_code": "PD Salt",
+    "aliases": [
+      "P Salt",
+      "Philip Salt"
+    ],
+    "primary_role": "wk",
+    "verification_status": "verified"
+  },
+  "P_RAJAT_PATIDAR": {
+    "player_id": "P_RAJAT_PATIDAR",
+    "canonical_name": "Rajat Patidar",
+    "delivery_code": "RM Patidar",
+    "aliases": [
+      "R Patidar"
+    ],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_LIAM_LIVINGSTONE": {
+    "player_id": "P_LIAM_LIVINGSTONE",
+    "canonical_name": "Liam Livingstone",
+    "delivery_code": "LS Livingstone",
+    "aliases": [
+      "L Livingstone"
+    ],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_TIM_DAVID": {
+    "player_id": "P_TIM_DAVID",
+    "canonical_name": "Tim David",
+    "delivery_code": "TH David",
+    "aliases": [
+      "T David"
+    ],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_BHUVNESHWAR_KUMAR": {
+    "player_id": "P_BHUVNESHWAR_KUMAR",
+    "canonical_name": "Bhuvneshwar Kumar",
+    "delivery_code": "B Kumar",
+    "aliases": [
+      "Bhuvneshwar"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_JOSH_HAZLEWOOD": {
+    "player_id": "P_JOSH_HAZLEWOOD",
+    "canonical_name": "Josh Hazlewood",
+    "delivery_code": "JR Hazlewood",
+    "aliases": [
+      "J Hazlewood"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_YASH_DAYAL": {
+    "player_id": "P_YASH_DAYAL",
+    "canonical_name": "Yash Dayal",
+    "delivery_code": "Yash Dayal",
+    "aliases": [
+      "Y Dayal"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_JACOB_DUFFY": {
+    "player_id": "P_JACOB_DUFFY",
+    "canonical_name": "Jacob Duffy",
+    "delivery_code": "Jacob Duffy",
+    "aliases": [
+      "J Duffy"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_JACOB_BETHELL": {
+    "player_id": "P_JACOB_BETHELL",
+    "canonical_name": "Jacob Bethell",
+    "delivery_code": "Jacob Bethell",
+    "aliases": [
+      "J Bethell"
+    ],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_SWAPNIL_SINGH": {
+    "player_id": "P_SWAPNIL_SINGH",
+    "canonical_name": "Swapnil Singh",
+    "delivery_code": "Swapnil Singh",
+    "aliases": [
+      "S Singh (Spin)"
+    ],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_RASIKH_SALAM": {
+    "player_id": "P_RASIKH_SALAM",
+    "canonical_name": "Rasikh Salam",
+    "delivery_code": "Rasikh Salam",
+    "aliases": [
+      "Rasikh Dar"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_SUYASH_SHARMA": {
+    "player_id": "P_SUYASH_SHARMA",
+    "canonical_name": "Suyash Sharma",
+    "delivery_code": "Suyash Sharma",
+    "aliases": [
+      "S Sharma"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_LUNGI_NGIDI": {
+    "player_id": "P_LUNGI_NGIDI",
+    "canonical_name": "Lungi Ngidi",
+    "delivery_code": "L Ngidi",
+    "aliases": [
+      "Ngidi"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_NUWAN_THUSHARA": {
+    "player_id": "P_NUWAN_THUSHARA",
+    "canonical_name": "Nuwan Thushara",
+    "delivery_code": "N Thushara",
+    "aliases": [
+      "Nuwan Thushara"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_DEVDUTT_PADIKKAL": {
+    "player_id": "P_DEVDUTT_PADIKKAL",
+    "canonical_name": "Devdutt Padikkal",
+    "delivery_code": "D Padikkal",
+    "aliases": [
+      "Padikkal"
+    ],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_MANOJ_BHANDAGE": {
+    "player_id": "P_MANOJ_BHANDAGE",
+    "canonical_name": "Manoj Bhandage",
+    "delivery_code": "Manoj Bhandage",
+    "aliases": [],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_SWASTIK_CHHIKARA": {
+    "player_id": "P_SWASTIK_CHHIKARA",
+    "canonical_name": "Swastik Chhikara",
+    "delivery_code": "Swastik Chhikara",
+    "aliases": [],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_ROMARIO_SHEPHERD": {
+    "player_id": "P_ROMARIO_SHEPHERD",
+    "canonical_name": "Romario Shepherd",
+    "delivery_code": "R Shepherd",
+    "aliases": [
+      "Shepherd"
+    ],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_SHUBMAN_GILL": {
+    "player_id": "P_SHUBMAN_GILL",
+    "canonical_name": "Shubman Gill",
+    "delivery_code": "Shubman Gill",
+    "aliases": [
+      "S Gill"
+    ],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_JOS_BUTTLER": {
+    "player_id": "P_JOS_BUTTLER",
+    "canonical_name": "Jos Buttler",
+    "delivery_code": "JC Buttler",
+    "aliases": [
+      "J Buttler",
+      "Buttler"
+    ],
+    "primary_role": "wk",
+    "verification_status": "verified"
+  },
+  "P_SAI_SUDHARSAN": {
+    "player_id": "P_SAI_SUDHARSAN",
+    "canonical_name": "B Sai Sudharsan",
+    "delivery_code": "B Sai Sudharsan",
+    "aliases": [
+      "Sai Sudharsan"
+    ],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_RASHID_KHAN": {
+    "player_id": "P_RASHID_KHAN",
+    "canonical_name": "Rashid Khan",
+    "delivery_code": "Rashid Khan",
+    "aliases": [
+      "Rashid"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_KAGISO_RABADA": {
+    "player_id": "P_KAGISO_RABADA",
+    "canonical_name": "Kagiso Rabada",
+    "delivery_code": "K Rabada",
+    "aliases": [
+      "Rabada"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_R_SAI_KISHORE": {
+    "player_id": "P_R_SAI_KISHORE",
+    "canonical_name": "R Sai Kishore",
+    "delivery_code": "R Sai Kishore",
+    "aliases": [
+      "Sai Kishore"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_WASHINGTON_SUNDAR": {
+    "player_id": "P_WASHINGTON_SUNDAR",
+    "canonical_name": "Washington Sundar",
+    "delivery_code": "Washington Sundar",
+    "aliases": [
+      "W Sundar"
+    ],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_RAHUL_TEWATIA": {
+    "player_id": "P_RAHUL_TEWATIA",
+    "canonical_name": "Rahul Tewatia",
+    "delivery_code": "R Tewatia",
+    "aliases": [
+      "Tewatia"
+    ],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_SHAHRUKH_KHAN": {
+    "player_id": "P_SHAHRUKH_KHAN",
+    "canonical_name": "M Shahrukh Khan",
+    "delivery_code": "M Shahrukh Khan",
+    "aliases": [
+      "Shahrukh Khan"
+    ],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_GLENN_PHILLIPS": {
+    "player_id": "P_GLENN_PHILLIPS",
+    "canonical_name": "Glenn Phillips",
+    "delivery_code": "GD Phillips",
+    "aliases": [
+      "G Phillips"
+    ],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_GERALD_COETZEE": {
+    "player_id": "P_GERALD_COETZEE",
+    "canonical_name": "Gerald Coetzee",
+    "delivery_code": "G Coetzee",
+    "aliases": [
+      "Coetzee"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_ISHANT_SHARMA": {
+    "player_id": "P_ISHANT_SHARMA",
+    "canonical_name": "Ishant Sharma",
+    "delivery_code": "Ishant Sharma",
+    "aliases": [
+      "I Sharma"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_MAHIPAL_LOMROR": {
+    "player_id": "P_MAHIPAL_LOMROR",
+    "canonical_name": "Mahipal Lomror",
+    "delivery_code": "MK Lomror",
+    "aliases": [
+      "M Lomror"
+    ],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_TRAVIS_HEAD": {
+    "player_id": "P_TRAVIS_HEAD",
+    "canonical_name": "Travis Head",
+    "delivery_code": "TM Head",
+    "aliases": [
+      "T Head"
+    ],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_ISHAN_KISHAN": {
+    "player_id": "P_ISHAN_KISHAN",
+    "canonical_name": "Ishan Kishan",
+    "delivery_code": "Ishan Kishan",
+    "aliases": [
+      "I Kishan"
+    ],
+    "primary_role": "wk",
+    "verification_status": "verified"
+  },
+  "P_HEINRICH_KLAASEN": {
+    "player_id": "P_HEINRICH_KLAASEN",
+    "canonical_name": "Heinrich Klaasen",
+    "delivery_code": "H Klaasen",
+    "aliases": [
+      "Klaasen"
+    ],
+    "primary_role": "wk",
+    "verification_status": "verified"
+  },
+  "P_NITISH_KUMAR_REDDY": {
+    "player_id": "P_NITISH_KUMAR_REDDY",
+    "canonical_name": "Nitish Kumar Reddy",
+    "delivery_code": "Nithish Kumar Reddy",
+    "aliases": [
+      "NK Reddy"
+    ],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_PAT_CUMMINS": {
+    "player_id": "P_PAT_CUMMINS",
+    "canonical_name": "Pat Cummins",
+    "delivery_code": "PJ Cummins",
+    "aliases": [
+      "P Cummins",
+      "Cummins"
+    ],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_MOHAMMAD_SHAMI": {
+    "player_id": "P_MOHAMMAD_SHAMI",
+    "canonical_name": "Mohammad Shami",
+    "delivery_code": "Mohammed Shami",
+    "aliases": [
+      "M Shami",
+      "Shami"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_HARSHAL_PATEL": {
+    "player_id": "P_HARSHAL_PATEL",
+    "canonical_name": "Harshal Patel",
+    "delivery_code": "HV Patel",
+    "aliases": [
+      "H Patel"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_ADAM_ZAMPA": {
+    "player_id": "P_ADAM_ZAMPA",
+    "canonical_name": "Adam Zampa",
+    "delivery_code": "A Zampa",
+    "aliases": [
+      "Zampa"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_ABHINAV_MANOHAR": {
+    "player_id": "P_ABHINAV_MANOHAR",
+    "canonical_name": "Abhinav Manohar",
+    "delivery_code": "A Manohar",
+    "aliases": [
+      "Manohar"
+    ],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_JAYDEV_UNADKAT": {
+    "player_id": "P_JAYDEV_UNADKAT",
+    "canonical_name": "Jaydev Unadkat",
+    "delivery_code": "JD Unadkat",
+    "aliases": [
+      "J Unadkat"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_KL_RAHUL": {
+    "player_id": "P_KL_RAHUL",
+    "canonical_name": "KL Rahul",
+    "delivery_code": "KL Rahul",
+    "aliases": [
+      "K L Rahul",
+      "Rahul"
+    ],
+    "primary_role": "wk",
+    "verification_status": "verified"
+  },
+  "P_JAKE_FRASER_MCGURK": {
+    "player_id": "P_JAKE_FRASER_MCGURK",
+    "canonical_name": "Jake Fraser-McGurk",
+    "delivery_code": "J Fraser-McGurk",
+    "aliases": [
+      "Fraser-McGurk"
+    ],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_ABISHEK_POREL": {
+    "player_id": "P_ABISHEK_POREL",
+    "canonical_name": "Abishek Porel",
+    "delivery_code": "Abishek Porel",
+    "aliases": [
+      "A Porel"
+    ],
+    "primary_role": "wk",
+    "verification_status": "verified"
+  },
+  "P_FAF_DU_PLESSIS": {
+    "player_id": "P_FAF_DU_PLESSIS",
+    "canonical_name": "Faf du Plessis",
+    "delivery_code": "F du Plessis",
+    "aliases": [
+      "du Plessis",
+      "Faf"
+    ],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_TRISTAN_STUBBS": {
+    "player_id": "P_TRISTAN_STUBBS",
+    "canonical_name": "Tristan Stubbs",
+    "delivery_code": "T Stubbs",
+    "aliases": [
+      "Stubbs"
+    ],
+    "primary_role": "wk",
+    "verification_status": "verified"
+  },
+  "P_AXAR_PATEL": {
+    "player_id": "P_AXAR_PATEL",
+    "canonical_name": "Axar Patel",
+    "delivery_code": "AR Patel",
+    "aliases": [
+      "A Patel",
+      "Axar"
+    ],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_ASHUTOSH_SHARMA": {
+    "player_id": "P_ASHUTOSH_SHARMA",
+    "canonical_name": "Ashutosh Sharma",
+    "delivery_code": "Ashutosh Sharma",
+    "aliases": [],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_MITCHELL_STARC": {
+    "player_id": "P_MITCHELL_STARC",
+    "canonical_name": "Mitchell Starc",
+    "delivery_code": "MA Starc",
+    "aliases": [
+      "M Starc",
+      "Starc"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_KULDEEP_YADAV": {
+    "player_id": "P_KULDEEP_YADAV",
+    "canonical_name": "Kuldeep Yadav",
+    "delivery_code": "Kuldeep Yadav",
+    "aliases": [
+      "K Yadav"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_MUKESH_KUMAR": {
+    "player_id": "P_MUKESH_KUMAR",
+    "canonical_name": "Mukesh Kumar",
+    "delivery_code": "Mukesh Kumar",
+    "aliases": [
+      "M Kumar"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_T_NATARAJAN": {
+    "player_id": "P_T_NATARAJAN",
+    "canonical_name": "T Natarajan",
+    "delivery_code": "T Natarajan",
+    "aliases": [
+      "Natarajan"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_HARRY_BROOK": {
+    "player_id": "P_HARRY_BROOK",
+    "canonical_name": "Harry Brook",
+    "delivery_code": "Harry Brook",
+    "aliases": [
+      "H Brook"
+    ],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_SUNIL_NARINE": {
+    "player_id": "P_SUNIL_NARINE",
+    "canonical_name": "Sunil Narine",
+    "delivery_code": "SP Narine",
+    "aliases": [
+      "S Narine",
+      "Narine"
+    ],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_ANDRE_RUSSELL": {
+    "player_id": "P_ANDRE_RUSSELL",
+    "canonical_name": "Andre Russell",
+    "delivery_code": "AD Russell",
+    "aliases": [
+      "A Russell",
+      "Russell"
+    ],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_RINKU_SINGH": {
+    "player_id": "P_RINKU_SINGH",
+    "canonical_name": "Rinku Singh",
+    "delivery_code": "RK Singh",
+    "aliases": [
+      "Rinku"
+    ],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_VARUN_CHAKRAVARTHY": {
+    "player_id": "P_VARUN_CHAKRAVARTHY",
+    "canonical_name": "Varun Chakravarthy",
+    "delivery_code": "CV Varun",
+    "aliases": [
+      "Varun C"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_QUINTON_DE_KOCK": {
+    "player_id": "P_QUINTON_DE_KOCK",
+    "canonical_name": "Quinton de Kock",
+    "delivery_code": "Q de Kock",
+    "aliases": [
+      "de Kock"
+    ],
+    "primary_role": "wk",
+    "verification_status": "verified"
+  },
+  "P_AJINKYA_RAHANE": {
+    "player_id": "P_AJINKYA_RAHANE",
+    "canonical_name": "Ajinkya Rahane",
+    "delivery_code": "AM Rahane",
+    "aliases": [
+      "Rahane"
+    ],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_HARSHIT_RANA": {
+    "player_id": "P_HARSHIT_RANA",
+    "canonical_name": "Harshit Rana",
+    "delivery_code": "Harshit Rana",
+    "aliases": [
+      "H Rana"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_ANRICH_NORTJE": {
+    "player_id": "P_ANRICH_NORTJE",
+    "canonical_name": "Anrich Nortje",
+    "delivery_code": "A Nortje",
+    "aliases": [
+      "Nortje"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_RAMANDEEP_SINGH": {
+    "player_id": "P_RAMANDEEP_SINGH",
+    "canonical_name": "Ramandeep Singh",
+    "delivery_code": "Ramandeep Singh",
+    "aliases": [],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_YASHASVI_JAISWAL": {
+    "player_id": "P_YASHASVI_JAISWAL",
+    "canonical_name": "Yashasvi Jaiswal",
+    "delivery_code": "YBK Jaiswal",
+    "aliases": [
+      "Jaiswal"
+    ],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_SANJU_SAMSON": {
+    "player_id": "P_SANJU_SAMSON",
+    "canonical_name": "Sanju Samson",
+    "delivery_code": "SV Samson",
+    "aliases": [
+      "Samson"
+    ],
+    "primary_role": "wk",
+    "verification_status": "verified"
+  },
+  "P_RIYAN_PARAG": {
+    "player_id": "P_RIYAN_PARAG",
+    "canonical_name": "Riyan Parag",
+    "delivery_code": "R Parag",
+    "aliases": [
+      "Parag"
+    ],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_SHIMRON_HETMYER": {
+    "player_id": "P_SHIMRON_HETMYER",
+    "canonical_name": "Shimron Hetmyer",
+    "delivery_code": "SO Hetmyer",
+    "aliases": [
+      "Hetmyer"
+    ],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_DHRUV_JUREL": {
+    "player_id": "P_DHRUV_JUREL",
+    "canonical_name": "Dhruv Jurel",
+    "delivery_code": "Dhruv Jurel",
+    "aliases": [
+      "D Jurel"
+    ],
+    "primary_role": "wk",
+    "verification_status": "verified"
+  },
+  "P_NITISH_RANA": {
+    "player_id": "P_NITISH_RANA",
+    "canonical_name": "Nitish Rana",
+    "delivery_code": "N Rana",
+    "aliases": [
+      "Rana"
+    ],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_WANINDU_HASARANGA": {
+    "player_id": "P_WANINDU_HASARANGA",
+    "canonical_name": "Wanindu Hasaranga",
+    "delivery_code": "PWH de Silva",
+    "aliases": [
+      "Hasaranga"
+    ],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_JOFRA_ARCHER": {
+    "player_id": "P_JOFRA_ARCHER",
+    "canonical_name": "Jofra Archer",
+    "delivery_code": "JC Archer",
+    "aliases": [
+      "Archer"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_MAHEESH_THEEKSHANA": {
+    "player_id": "P_MAHEESH_THEEKSHANA",
+    "canonical_name": "Maheesh Theekshana",
+    "delivery_code": "M Theekshana",
+    "aliases": [
+      "Theekshana"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_TUSHAR_DESHPANDE": {
+    "player_id": "P_TUSHAR_DESHPANDE",
+    "canonical_name": "Tushar Deshpande",
+    "delivery_code": "TU Deshpande",
+    "aliases": [
+      "T Deshpande"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_RISHABH_PANT": {
+    "player_id": "P_RISHABH_PANT",
+    "canonical_name": "Rishabh Pant",
+    "delivery_code": "RR Pant",
+    "aliases": [
+      "R Pant",
+      "Pant"
+    ],
+    "primary_role": "wk",
+    "verification_status": "verified"
+  },
+  "P_NICHOLAS_POORAN": {
+    "player_id": "P_NICHOLAS_POORAN",
+    "canonical_name": "Nicholas Pooran",
+    "delivery_code": "N Pooran",
+    "aliases": [
+      "Pooran"
+    ],
+    "primary_role": "wk",
+    "verification_status": "verified"
+  },
+  "P_AIDEN_MARKRAM": {
+    "player_id": "P_AIDEN_MARKRAM",
+    "canonical_name": "Aiden Markram",
+    "delivery_code": "AK Markram",
+    "aliases": [
+      "Markram"
+    ],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_MITCHELL_MARSH": {
+    "player_id": "P_MITCHELL_MARSH",
+    "canonical_name": "Mitchell Marsh",
+    "delivery_code": "MR Marsh",
+    "aliases": [
+      "M Marsh"
+    ],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_AYUSH_BADONI": {
+    "player_id": "P_AYUSH_BADONI",
+    "canonical_name": "Ayush Badoni",
+    "delivery_code": "A Badoni",
+    "aliases": [
+      "Badoni"
+    ],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_DAVID_MILLER": {
+    "player_id": "P_DAVID_MILLER",
+    "canonical_name": "David Miller",
+    "delivery_code": "DA Miller",
+    "aliases": [
+      "Miller",
+      "D Miller"
+    ],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_RAVI_BISHNOI": {
+    "player_id": "P_RAVI_BISHNOI",
+    "canonical_name": "Ravi Bishnoi",
+    "delivery_code": "R Bishnoi",
+    "aliases": [
+      "Bishnoi"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_AVESH_KHAN": {
+    "player_id": "P_AVESH_KHAN",
+    "canonical_name": "Avesh Khan",
+    "delivery_code": "Avesh Khan",
+    "aliases": [
+      "A Khan"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_AKASH_DEEP": {
+    "player_id": "P_AKASH_DEEP",
+    "canonical_name": "Akash Deep",
+    "delivery_code": "Akash Deep",
+    "aliases": [],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_MAYANK_YADAV": {
+    "player_id": "P_MAYANK_YADAV",
+    "canonical_name": "Mayank Yadav",
+    "delivery_code": "Mayank Yadav",
+    "aliases": [],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_ARSHDEEP_SINGH": {
+    "player_id": "P_ARSHDEEP_SINGH",
+    "canonical_name": "Arshdeep Singh",
+    "delivery_code": "Arshdeep Singh",
+    "aliases": [
+      "Arshdeep"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_YUZVENDRA_CHAHAL": {
+    "player_id": "P_YUZVENDRA_CHAHAL",
+    "canonical_name": "Yuzvendra Chahal",
+    "delivery_code": "YS Chahal",
+    "aliases": [
+      "Chahal"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_GLENN_MAXWELL": {
+    "player_id": "P_GLENN_MAXWELL",
+    "canonical_name": "Glenn Maxwell",
+    "delivery_code": "GJ Maxwell",
+    "aliases": [
+      "Maxwell"
+    ],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_MARCUS_STOINIS": {
+    "player_id": "P_MARCUS_STOINIS",
+    "canonical_name": "Marcus Stoinis",
+    "delivery_code": "MP Stoinis",
+    "aliases": [
+      "Stoinis"
+    ],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_PRABHSIMRAN_SINGH": {
+    "player_id": "P_PRABHSIMRAN_SINGH",
+    "canonical_name": "Prabhsimran Singh",
+    "delivery_code": "P Simran Singh",
+    "aliases": [
+      "Prabhsimran"
+    ],
+    "primary_role": "wk",
+    "verification_status": "verified"
+  },
+  "P_NEHAL_WADHERA": {
+    "player_id": "P_NEHAL_WADHERA",
+    "canonical_name": "Nehal Wadhera",
+    "delivery_code": "N Wadhera",
+    "aliases": [
+      "Wadhera"
+    ],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_MARCO_JANSEN": {
+    "player_id": "P_MARCO_JANSEN",
+    "canonical_name": "Marco Jansen",
+    "delivery_code": "M Jansen",
+    "aliases": [
+      "Jansen"
+    ],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_LOCKIE_FERGUSON": {
+    "player_id": "P_LOCKIE_FERGUSON",
+    "canonical_name": "Lockie Ferguson",
+    "delivery_code": "LH Ferguson",
+    "aliases": [
+      "Ferguson"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_AZMATULLAH_OMARZAI": {
+    "player_id": "P_AZMATULLAH_OMARZAI",
+    "canonical_name": "Azmatullah Omarzai",
+    "delivery_code": "Azmatullah Omarzai",
+    "aliases": [
+      "A Omarzai"
+    ],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_TRENT_BOULT": {
+    "player_id": "P_TRENT_BOULT",
+    "canonical_name": "Trent Boult",
+    "delivery_code": "TA Boult",
+    "aliases": [
+      "Boult"
+    ],
+    "primary_role": "bowl",
+    "verification_status": "verified"
+  },
+  "P_TILAK_VARMA": {
+    "player_id": "P_TILAK_VARMA",
+    "canonical_name": "Tilak Varma",
+    "delivery_code": "Tilak Varma",
+    "aliases": [
+      "N Tilak Varma"
+    ],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_WILL_JACKS": {
+    "player_id": "P_WILL_JACKS",
+    "canonical_name": "Will Jacks",
+    "delivery_code": "WG Jacks",
+    "aliases": [
+      "W Jacks"
+    ],
+    "primary_role": "all",
+    "verification_status": "verified"
+  },
+  "P_NAMAN_DHIR": {
+    "player_id": "P_NAMAN_DHIR",
+    "canonical_name": "Naman Dhir",
+    "delivery_code": "Naman Dhir",
+    "aliases": [],
+    "primary_role": "bat",
+    "verification_status": "verified"
+  },
+  "P_ROBIN_MINZ": {
+    "player_id": "P_ROBIN_MINZ",
+    "canonical_name": "Robin Minz",
+    "delivery_code": "Robin Minz",
+    "aliases": [],
+    "primary_role": "wk",
+    "verification_status": "verified"
+  },
+  "P_MITCHELL_SANTNER": {
+    "player_id": "P_MITCHELL_SANTNER",
+    "canonical_name": "Mitchell Santner",
+    "delivery_code": "MJ Santner",
+    "aliases": [
+      "Santner"
+    ],
+    "primary_role": "all",
+    "verification_status": "verified"
+  }
+}

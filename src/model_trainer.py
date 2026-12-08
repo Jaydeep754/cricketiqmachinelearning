@@ -78,15 +78,15 @@ def train_models(df: pd.DataFrame) -> tuple:
     models_to_train = {
         "Logistic Regression": Pipeline([
             ("scaler", StandardScaler()),
-            ("clf", LogisticRegression(max_iter=5000, C=0.5, class_weight="balanced")),
+            ("clf", LogisticRegression(max_iter=3000, C=0.5, class_weight="balanced")),
         ]),
         "Random Forest": RandomForestClassifier(
-            n_estimators=300, max_depth=8, min_samples_leaf=5,
-            class_weight="balanced", random_state=42,
+            n_estimators=150, max_depth=6, min_samples_leaf=4,
+            class_weight="balanced", random_state=42, n_jobs=-1
         ),
         "Gradient Boosting": GradientBoostingClassifier(
-            n_estimators=300, max_depth=4, learning_rate=0.05,
-            subsample=0.8, random_state=42,
+            n_estimators=150, max_depth=3, learning_rate=0.04,
+            subsample=0.85, random_state=42,
         ),
     }
 
@@ -94,9 +94,9 @@ def train_models(df: pd.DataFrame) -> tuple:
     results = []
 
     for name, model in models_to_train.items():
-        print(f"\nTraining {name}...")
-        # Calibrate via 5-fold CV on training data
-        calibrated = CalibratedClassifierCV(model, method="isotonic", cv=5)
+        print(f"\nTraining {name} (parallelized across CPU cores)...")
+        # Calibrate via 3-fold CV with parallel processing
+        calibrated = CalibratedClassifierCV(model, method="isotonic", cv=3, n_jobs=-1)
         calibrated.fit(X_train, y_train)
         trained[name] = calibrated
         r = evaluate(name, calibrated, X_val, y_val, X_test, y_test)
