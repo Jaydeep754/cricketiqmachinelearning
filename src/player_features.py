@@ -58,11 +58,16 @@ def _phase(over: int) -> str:
 
 # ─── Main builder ─────────────────────────────────────────────────────────────
 
-def build_player_stats(matches: pd.DataFrame, deliveries: pd.DataFrame) -> dict[int, dict]:
+def build_player_stats(matches: pd.DataFrame, deliveries: pd.DataFrame,
+                       extra_players: dict[int, set[str]] | None = None) -> dict[int, dict]:
     """
     Build a dict: match_id → {player_name → stats_dict}
     Stats are computed from deliveries in all matches BEFORE this match (chronological).
     Returns batting + bowling stats per player per match.
+
+    extra_players: optional {match_id → player names} to snapshot as well as those who
+    batted or bowled, e.g. the rest of a reconstructed XI. Without it, players who did not
+    get a bat or a bowl have no snapshot, and that gap depends on how the match went.
     """
     # Merge match date into deliveries
     del_with_date = deliveries.merge(
@@ -100,24 +105,32 @@ def build_player_stats(matches: pd.DataFrame, deliveries: pd.DataFrame) -> dict[
 
     # Per-match-per-player snapshot
     match_player_stats: dict[int, dict] = {}
-
-    prev_match_id = None
-    current_match_deliveries = []
+    match_venue_map = dict(zip(matches["id"], matches["venue"].fillna("Unknown")))
 
     ordered_match_ids = del_with_date["match_id"].unique()
 
     # Group by match, process in order
     for match_id, group in del_with_date.groupby("match_id", sort=False):
-        venue = matches.loc[matches["id"] == match_id, "venue"].values
-        venue = venue[0] if len(venue) > 0 else "Unknown"
+        venue = match_venue_map.get(match_id, "Unknown")
 
         # Snapshot current stats BEFORE this match (for prediction use)
         snapshot = {}
 
         # Get all unique players in this match
-        batters_in_match = group["batter"].unique()
-        bowlers_in_match = group["bowler"].unique()
-        all_players = set(batters_in_match) | set(bowlers_in_match)
+        batters_col = group["batter"].values
+        bowlers_col = group["bowler"].values
+        runs_col = group["batsman_runs"].values
+        extras_col = group["extra_runs"].values
+        totals_col = group["total_runs"].values
+        is_wkt_col = group["is_wicket"].values
+        overs_col = group["over"].values
+        p_diss_col = group["player_dismissed"].values
+        diss_kind_col = group["dismissal_kind"].values
+        extras_type_col = group["extras_type"].values if "extras_type" in group.columns else np.full(len(group), None)
+
+        all_players = set(batters_col) | set(bowlers_col)
+        if extra_players:
+            all_players |= extra_players.get(match_id, set())
 
         for player in all_players:
             bs = bat_stats[player]
@@ -172,24 +185,23 @@ def build_player_stats(matches: pd.DataFrame, deliveries: pd.DataFrame) -> dict[
 
         match_player_stats[match_id] = snapshot
 
-        # Now UPDATE stats with this match's deliveries
-        # --- Batting update ---
+        # Now UPDATE stats with this match's deliveries via direct vector iteration
         innings_tracker: dict[str, dict] = defaultdict(lambda: {"runs": 0, "balls": 0, "dismissed": False})
-        for _, row in group.iterrows():
-            b = row["batter"]
-            bowler = row["bowler"]
-            runs = int(row["batsman_runs"])
-            extra = int(row["extra_runs"])
-            total = int(row["total_runs"])
-            is_wkt = int(row["is_wicket"])
-            over = int(row["over"])
-            phase = _phase(over)
+        for b, bowler, runs, extra, total, is_wkt, over, p_diss, diss_kind, ext_type in zip(
+            batters_col, bowlers_col, runs_col, extras_col, totals_col,
+            is_wkt_col, overs_col, p_diss_col, diss_kind_col, extras_type_col
+        ):
+            runs = int(runs)
+            extra = int(extra)
+            total = int(total)
+            is_wkt = bool(is_wkt)
+            phase = "pp" if over < 6 else ("mid" if over < 15 else "death")
 
             bat_stats[b]["balls"] += 1
             bat_stats[b]["runs"] += runs
             if runs == 4:
                 bat_stats[b]["fours"] += 1
-            if runs == 6:
+            elif runs == 6:
                 bat_stats[b]["sixes"] += 1
             if phase == "pp":
                 bat_stats[b]["pp_runs"] += runs
@@ -204,35 +216,35 @@ def build_player_stats(matches: pd.DataFrame, deliveries: pd.DataFrame) -> dict[
             innings_tracker[b]["runs"] += runs
             innings_tracker[b]["balls"] += 1
 
-            if is_wkt and row["player_dismissed"] == b:
+            if is_wkt and p_diss == b:
                 bat_stats[b]["dismissals"] += 1
                 innings_tracker[b]["dismissed"] = True
 
             # Batter vs Bowler
             bvb[(b, bowler)]["runs"] += runs
             bvb[(b, bowler)]["balls"] += 1
-            if is_wkt and row["player_dismissed"] == b:
+            if is_wkt and p_diss == b:
                 bvb[(b, bowler)]["dismissals"] += 1
 
             # Venue batting
             bat_venue[(b, venue)]["runs"] += runs
             bat_venue[(b, venue)]["balls"] += 1
-            if is_wkt and row["player_dismissed"] == b:
+            if is_wkt and p_diss == b:
                 bat_venue[(b, venue)]["dismissals"] += 1
 
             # --- Bowling update ---
             bwl = bowl_stats[bowler]
-            if row.get("extras_type") not in ["wides", "noballs"]:
+            if ext_type not in ("wides", "noballs"):
                 bwl["balls"] += 1
                 if runs == 0 and extra == 0:
                     bwl["dots"] += 1
             bwl["runs"] += total  # total includes extras
-            bowler_wicket = _is_bowler_wicket(row)
+            bowler_wicket = is_wkt and diss_kind not in NON_BOWLER_DISMISSALS
             if bowler_wicket:
                 bwl["wickets"] += 1
             if runs == 4:
                 bwl["fours"] += 1
-            if runs == 6:
+            elif runs == 6:
                 bwl["sixes"] += 1
             if phase == "pp":
                 bwl["pp_balls"] += 1
@@ -261,7 +273,7 @@ def build_player_stats(matches: pd.DataFrame, deliveries: pd.DataFrame) -> dict[
             bat_stats[batter]["innings"] += 1
             bat_stats[batter]["recent_scores"].append((inn["runs"], inn["balls"]))
 
-    return match_player_stats, bvb
+    return match_player_stats, dict(bvb)
 
 
 def build_global_player_stats(matches: pd.DataFrame, deliveries: pd.DataFrame) -> dict:
@@ -298,20 +310,32 @@ def build_global_player_stats(matches: pd.DataFrame, deliveries: pd.DataFrame) -
 
     for match_id, grp in del_with_date.groupby("match_id", sort=False):
         inn_t: dict[str, dict] = defaultdict(lambda: {"runs": 0, "balls": 0, "dismissed": False})
-        for _, row in grp.iterrows():
-            b = row["batter"]
-            bwlr = row["bowler"]
-            runs = int(row["batsman_runs"])
-            extra = int(row["extra_runs"])
-            total = int(row["total_runs"])
-            is_wkt = int(row["is_wicket"])
-            over = int(row["over"])
-            phase = _phase(over)
+
+        b_vals = grp["batter"].values
+        bwlr_vals = grp["bowler"].values
+        runs_vals = grp["batsman_runs"].values
+        extra_vals = grp["extra_runs"].values
+        total_vals = grp["total_runs"].values
+        is_wkt_vals = grp["is_wicket"].values
+        over_vals = grp["over"].values
+        pdiss_vals = grp["player_dismissed"].values
+        dissk_vals = grp["dismissal_kind"].values
+        ext_type_vals = grp["extras_type"].values if "extras_type" in grp.columns else np.full(len(grp), None)
+
+        for b, bwlr, runs, extra, total, is_wkt, over, p_diss, diss_kind, ext_type in zip(
+            b_vals, bwlr_vals, runs_vals, extra_vals, total_vals,
+            is_wkt_vals, over_vals, pdiss_vals, dissk_vals, ext_type_vals
+        ):
+            runs = int(runs)
+            extra = int(extra)
+            total = int(total)
+            is_wkt = bool(is_wkt)
+            phase = "pp" if over < 6 else ("mid" if over < 15 else "death")
 
             bat[b]["balls"] += 1
             bat[b]["runs"] += runs
             if runs == 4: bat[b]["fours"] += 1
-            if runs == 6: bat[b]["sixes"] += 1
+            elif runs == 6: bat[b]["sixes"] += 1
             if phase == "pp":
                 bat[b]["pp_runs"] += runs; bat[b]["pp_balls"] += 1
             elif phase == "mid":
@@ -321,23 +345,23 @@ def build_global_player_stats(matches: pd.DataFrame, deliveries: pd.DataFrame) -
 
             inn_t[b]["runs"] += runs
             inn_t[b]["balls"] += 1
-            if is_wkt and row["player_dismissed"] == b:
+            if is_wkt and p_diss == b:
                 bat[b]["dismissals"] += 1
                 inn_t[b]["dismissed"] = True
 
             # BvB
             bvb_raw[(b, bwlr)]["runs"] += runs
             bvb_raw[(b, bwlr)]["balls"] += 1
-            if is_wkt and row["player_dismissed"] == b:
+            if is_wkt and p_diss == b:
                 bvb_raw[(b, bwlr)]["dismissals"] += 1
 
             # Bowling
             bwl = bowl[bwlr]
-            if row.get("extras_type") not in ["wides", "noballs"]:
+            if ext_type not in ("wides", "noballs"):
                 bwl["balls"] += 1
                 if runs == 0 and extra == 0: bwl["dots"] += 1
             bwl["runs"] += total
-            bowler_wicket = _is_bowler_wicket(row)
+            bowler_wicket = is_wkt and diss_kind not in NON_BOWLER_DISMISSALS
             if bowler_wicket:
                 bwl["wickets"] += 1
             if phase == "pp":
@@ -486,26 +510,36 @@ def build_venue_player_stats(
         "bowl_wickets": 0,
     })
 
-    for _, row in venue_deliveries.iterrows():
-        batter = row["batter"]
-        bowler = row["bowler"]
-        match_id = row["match_id"]
-        runs = int(row["batsman_runs"])
-        total = int(row["total_runs"])
-        is_bowler_wicket = _is_bowler_wicket(row)
+    batters = venue_deliveries["batter"].values
+    bowlers = venue_deliveries["bowler"].values
+    mids = venue_deliveries["match_id"].values
+    runs_arr = venue_deliveries["batsman_runs"].values
+    totals = venue_deliveries["total_runs"].values
+    is_wkts = venue_deliveries["is_wicket"].values
+    pdiss = venue_deliveries["player_dismissed"].values
+    dissk = venue_deliveries["dismissal_kind"].values
+    ext_types = venue_deliveries["extras_type"].values if "extras_type" in venue_deliveries.columns else np.full(len(venue_deliveries), None)
+
+    for batter, bowler, match_id, runs, total, is_wkt, p_diss, diss_kind, ext_type in zip(
+        batters, bowlers, mids, runs_arr, totals, is_wkts, pdiss, dissk, ext_types
+    ):
+        runs = int(runs)
+        total = int(total)
+        is_wkt = bool(is_wkt)
+        is_bowler_wkt = is_wkt and diss_kind not in NON_BOWLER_DISMISSALS
 
         batter_stats = stats[batter]
         batter_stats["bat_runs"] += runs
         batter_stats["bat_balls"] += 1
         batter_stats["bat_innings"].add(match_id)
-        if row["is_wicket"] and row["player_dismissed"] == batter:
+        if is_wkt and p_diss == batter:
             batter_stats["bat_dismissals"] += 1
 
         bowler_stats = stats[bowler]
         bowler_stats["bowl_runs"] += total
-        if row["extras_type"] not in ["wides", "noballs"]:
+        if ext_type not in ("wides", "noballs"):
             bowler_stats["bowl_balls"] += 1
-        if is_bowler_wicket:
+        if is_bowler_wkt:
             bowler_stats["bowl_wickets"] += 1
 
     result = {}

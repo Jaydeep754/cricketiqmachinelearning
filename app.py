@@ -3,6 +3,7 @@ app.py — CricketIQ 2.0
 Player-Level IPL Match Winner Prediction
 """
 from __future__ import annotations
+import json
 from pathlib import Path
 
 import joblib
@@ -12,18 +13,20 @@ import streamlit as st
 
 from src.data_loader import load_data, CURRENT_TEAMS
 from src.player_features import (
-    build_player_stats, build_global_player_stats, build_venue_player_stats,
-    get_bvb_stats
+    build_player_stats, build_global_player_stats, get_bvb_stats
 )
 from src.squad_features import (
     compute_xi_features, squad_batting_features, squad_bowling_features
 )
-from src.venue_features import build_venue_stats
+from src.venue_features import build_venue_stats, venue_phase_summary
 from src.feature_pipeline import ALL_FEATURES
 from src.squad_data import get_squad_data
+from src.player_registry import GLOBAL_PLAYER_REGISTRY
+from src.matchup_engine import select_bvb_bowlers, select_bvb_batters, bvb_eval
+from src.match_engine import confidence_label, load_engine, predict_match
+from src.captain_records import load_captain_records
 
 BASE_DIR  = Path(__file__).resolve().parent
-MODEL_PATH = BASE_DIR / "models" / "cricketiq_model.pkl"
 
 st.set_page_config(
     page_title="CricketIQ 2.0 | IPL Prediction",
@@ -146,6 +149,14 @@ def perf_badge(score: int) -> str:
 
 
 def role_of(player: str, gs: dict) -> str:
+    ident = GLOBAL_PLAYER_REGISTRY.resolve(player)
+    if ident and ident.primary_role:
+        r = ident.primary_role
+        if r in ("bat", "bowl", "all"):
+            return r
+        if r == "wk":
+            return "bat"
+
     s = gs.get(player, {})
     ib = s.get("is_batter", False)
     iw = s.get("is_bowler", False)
@@ -174,6 +185,62 @@ def stat_line(player: str, gs: dict) -> str:
         parts.append(f"Econ {s.get('bowl_econ', 0):.1f}")
         parts.append(f"{s.get('bowl_wickets', 0)}w")
     return " · ".join(parts) if parts else "Debut / No data"
+
+
+def fmt_stat(value, spec: str = ".1f") -> str:
+    return "—" if value is None else format(value, spec)
+
+
+def bowler_table(rows: list[dict]) -> pd.DataFrame:
+    return pd.DataFrame([{
+        "Bowler": r["player"],
+        "Overs": r["balls"] / 6,
+        "Exp dots": round(r["exp_dots"], 1),
+        "Exp wickets": round(r["exp_wickets"], 2),
+        "Exp runs": round(r["exp_runs"], 1),
+        "Exp econ": round(r["exp_econ"], 2),
+        "Career wkts": r["career_wickets"],
+        "Career avg": fmt_stat(r["career_avg"]),
+        "Career SR": fmt_stat(r["career_sr"]),
+        "Career econ": round(r["career_econ"], 2),
+        "Career dot %": fmt_stat(None if r["career_dot_rate"] is None else r["career_dot_rate"] * 100, ".0f"),
+    } for r in rows])
+
+
+def batter_table(rows: list[dict]) -> pd.DataFrame:
+    return pd.DataFrame([{
+        "Batter": r["player"],
+        "Exp runs": round(r["exp_runs"], 1),
+        "Exp balls": round(r["exp_balls"], 1),
+        "Exp SR": round(r["exp_sr"], 1),
+        "Out chance": f"{r['out_chance']:.0%}",
+        "Career runs": r["career_runs"],
+        "Career avg": fmt_stat(r["career_avg"]),
+        "Career SR": fmt_stat(r["career_sr"]),
+    } for r in rows])
+
+
+def venue_batter_table(rows: list[dict], team_of=None) -> pd.DataFrame:
+    return pd.DataFrame([{
+        "Batter": r["player"],
+        **({"Team": team_of(r["player"])} if team_of else {}),
+        "Inns": r["innings"],
+        "Runs": r["runs"],
+        "Avg": fmt_stat(r["avg"]),
+        "SR": round(r["sr"], 1),
+    } for r in rows])
+
+
+def venue_bowler_table(rows: list[dict], team_of=None) -> pd.DataFrame:
+    return pd.DataFrame([{
+        "Bowler": r["player"],
+        **({"Team": team_of(r["player"])} if team_of else {}),
+        "Mat": r["matches"],
+        "Wkts": r["wickets"],
+        "Econ": round(r["econ"], 2),
+        "Dot balls": r["dots"],
+        "Dot %": round(r["dot_rate"] * 100),
+    } for r in rows])
 
 
 def top_n_by(xi, gs, key, n=3, hi=True):
@@ -209,165 +276,113 @@ def venue_toss_metrics(venue_matches: pd.DataFrame) -> dict[str, float]:
     }
 
 
-def select_bvb_bowlers(xi: list[str], gs: dict, n: int = 5) -> list[str]:
-    """
-    Selects legitimate frontline bowlers and primary bowling all-rounders from the Playing XI.
-    Disqualifies pure specialist batters and wicketkeepers (e.g. Phil Salt, Buttler, Kohli).
-    Sorts candidate bowlers by bowling authority, career balls bowled, and wickets.
-    """
-    candidates = []
-    for p in xi:
-        s = gs.get(p, {})
-        role = role_of(p, gs)
-        balls = s.get("bowl_balls", 0)
-        wkts = s.get("bowl_wickets", 0)
-
-        # Strictly disqualify pure batters who do not regularly bowl in IPL
-        if role == "bat" and balls < 60:
-            continue
-        if balls == 0 and role != "bowl":
-            continue
-
-        # Priority score: specialist bowlers get top priority + proven workload
-        score = (3000 if role == "bowl" else (1500 if role == "all" else 0)) + balls + (wkts * 10)
-        candidates.append((p, score, balls, wkts))
-
-    candidates.sort(key=lambda x: x[1], reverse=True)
-    bowlers = [p for p, _, _, _ in candidates[:n]]
-
-    # Fallback to reverse XI (tail-end bowlers) if fewer than n qualify
-    if len(bowlers) < n:
-        for p in reversed(xi):
-            if p not in bowlers:
-                bowlers.append(p)
-            if len(bowlers) == n:
-                break
-    return bowlers[:n]
-
-
-def select_bvb_batters(xi: list[str], gs: dict, n: int = 5) -> list[str]:
-    """
-    Selects top 5 primary batsmen from Playing XI according to batting order and role.
-    Excludes tailenders and pure bowlers.
-    """
-    batters = []
-    for p in xi:
-        s = gs.get(p, {})
-        role = role_of(p, gs)
-        if role in ("bat", "all") or s.get("bat_runs", 0) >= 100:
-            batters.append(p)
-        if len(batters) == n:
-            break
-    if len(batters) < n:
-        for p in xi:
-            if p not in batters:
-                batters.append(p)
-            if len(batters) == n:
-                break
-    return batters[:n]
-
-
-def bvb_eval(s: dict) -> tuple[str, str, str]:
-    """
-    Returns (label, text_color, border_color).
-    Uses professional T20 cricket analytics balancing run rate and dismissal threat:
-    - Net BvB Impact Index = (Runs - 18 * Dismissals) / Balls * 100.
-    - If balls < 6: Neutral / Limited H2H data.
-    - Bowler dominance: Multiple wickets, low avg, or heavy dot-ball pressure.
-    - Batter dominance: High strike rate without getting out.
-    - Balanced: Fair fight, standard T20 parity.
-    """
-    b = s.get("bvb_balls", 0)
-    r = s.get("bvb_runs", 0)
-    w = s.get("bvb_dismissals", 0)
-    sr = s.get("bvb_sr", 125.0)
-    avg = s.get("bvb_avg", 22.0)
-    net = s.get("bvb_net_impact", 40.0)
-
-    if b < 6:
-        return "⚪ Limited H2H (<6b)", "rgba(255,255,255,0.45)", "rgba(255,255,255,0.12)"
-
-    # Deep Bowler Dominance (Wickets threat or heavily suppressed runs)
-    if (w >= 2 and avg <= 22.0) or (w >= 1 and b <= 12 and r <= 12) or (net <= 10.0 and b >= 8):
-        return "🔴 Bowler Dominates", "#f87171", "rgba(248,113,113,0.4)"
-
-    # Moderate Bowler Advantage
-    if (w >= 1 and sr <= 120.0) or (sr < 108.0) or (net < 32.0):
-        return "🟠 Bowler Advantage", "#fb923c", "rgba(251,146,60,0.4)"
-
-    # Deep Batter Dominance (Heavy boundary scoring, zero/minimal dismissals)
-    if (sr >= 165.0 and w == 0 and b >= 10) or (sr >= 180.0 and w <= 1 and b >= 15) or (net >= 95.0 and b >= 10):
-        return "🟢 Batter Dominates", "#4ade80", "rgba(74,222,128,0.4)"
-
-    # Moderate Batter Advantage
-    if (sr >= 142.0 and w == 0) or (sr >= 152.0 and avg >= 32.0) or (net > 65.0):
-        return "🟢 Batter Advantage", "#86efac", "rgba(134,239,172,0.4)"
-
-    # Balanced / Even contest
-    return "⚖️ Balanced Matchup", "#fde047", "rgba(253,224,71,0.4)"
-
-
 # ── Data loading ──────────────────────────────────────────────────────────────
 
-@st.cache_resource(show_spinner="⚙️ Building player stats & IPL 2026 squad intelligence — first run ~45 s…")
+@st.cache_resource(show_spinner="⚡ Loading player stats & IPL squad intelligence…")
 def load_all():
     matches, deliveries = load_data(BASE_DIR)
+    cache_path = BASE_DIR / "data" / "precomputed_stats.joblib"
+    m_file = BASE_DIR / "data" / "matches.csv"
+    d_file = BASE_DIR / "data" / "deliveries.csv"
+
+    # Fast path: load precomputed stats cache in ~1-2 seconds
+    if cache_path.exists():
+        cache_mtime = cache_path.stat().st_mtime
+        loader_file = BASE_DIR / "src" / "data_loader.py"
+        if all(cache_mtime >= f.stat().st_mtime for f in (m_file, d_file, loader_file)):
+            cached = joblib.load(cache_path)
+            return (
+                matches, deliveries,
+                cached["player_stats_all"],
+                cached["bvb"],
+                cached["venue_stats"],
+                cached["current_ps"],
+                cached["global_stats"],
+                cached["venues"]
+            )
+
+    # Slow path: compute once and persist cache
     player_stats_all, bvb = build_player_stats(matches, deliveries)
     global_stats          = build_global_player_stats(matches, deliveries)
     venue_stats           = build_venue_stats(matches, deliveries)
     last_mid              = matches["id"].iloc[-1]
     current_ps            = player_stats_all.get(last_mid, {})
     venues                = sorted(matches["venue"].dropna().unique().tolist())
-    squad_data            = get_squad_data(BASE_DIR)
-    return matches, deliveries, player_stats_all, bvb, venue_stats, current_ps, global_stats, venues, squad_data
+
+    joblib.dump({
+        "player_stats_all": player_stats_all,
+        "bvb": bvb,
+        "venue_stats": venue_stats,
+        "current_ps": current_ps,
+        "global_stats": global_stats,
+        "venues": venues
+    }, cache_path, compress=1)
+
+    return matches, deliveries, player_stats_all, bvb, venue_stats, current_ps, global_stats, venues
 
 
-@st.cache_resource(show_spinner="🤖 Loading model…")
-def load_model():
-    if MODEL_PATH.exists():
-        loaded = joblib.load(MODEL_PATH)
-        if isinstance(loaded, dict):
-            return loaded
-        # Robust fallback: wrap bare scikit-learn Pipeline/estimator
-        FEATURE_COLS = [
-            'diff_bat_avg', 'diff_bat_sr', 'diff_bat_death_sr', 'diff_bat_pp_sr',
-            'diff_boundary_rate', 'diff_bowl_econ', 'diff_wicket_rate',
-            'diff_pp_econ', 'diff_death_econ', 'diff_bowl_dot_rate', 'toss_venue_edge'
-        ]
-        return {
-            "model": loaded,
-            "model_name": "Symmetric Calibrated Logistic Regression",
-            "features": FEATURE_COLS,
-            "test_acc": 0.616,
-            "roc_auc": 0.671
-        }
-    return None
+def get_roster_fingerprint(season: str = "2026") -> str:
+    from src.squad_reconciliation import compute_roster_fingerprint
+    roster_file = BASE_DIR / "data" / "authoritative_rosters.json"
+    override_file = BASE_DIR / "data" / "roster_overrides.json"
+    if roster_file.exists():
+        with open(roster_file, "r", encoding="utf-8") as f:
+            rdata = json.load(f)
+        odata = []
+        if override_file.exists():
+            with open(override_file, "r", encoding="utf-8") as f:
+                odata = json.load(f)
+        return compute_roster_fingerprint(season, rdata, odata)
+    return "default_fp"
+
+
+@st.cache_data
+def load_squad_data_fingerprinted(season: str, fingerprint: str) -> dict:
+    return get_squad_data(BASE_DIR, season=season)
+
+
+@st.cache_resource(show_spinner="🤖 Loading match engine…")
+def load_match_engine():
+    return load_engine()
+
+
+def captain_summary(name: str) -> str:
+    record = captain_records.get(name)
+    if not record:
+        return f"{name}: has not captained in the IPL (2008–2026)"
+    return (
+        f"{name}: {record['wins']} wins in {record['played']} IPL matches as captain "
+        f"({record['win_rate']:.0%}, {record['first']}–{record['last']})"
+    )
 
 
 try:
     (matches, deliveries, player_stats_all, bvb,
-     venue_stats, current_ps, global_stats, venues,
-     squad_data) = load_all()
+     venue_stats, current_ps, global_stats, venues) = load_all()
 except Exception as e:
     st.error(f"❌ Data load failed: {e}")
     st.stop()
 
-model_bundle = load_model()
+engine = load_match_engine()
+if engine is None:
+    st.error("❌ Match engine not found. Run `python scripts/train_engine.py` first.")
+    st.stop()
+captain_records = load_captain_records()
 
 # ── Hero ──────────────────────────────────────────────────────────────────────
 st.markdown('<div class="hero-title">🏏 CricketIQ 2.0</div>', unsafe_allow_html=True)
-st.markdown('<div class="hero-sub">Player-Level IPL Match Prediction · Ball-by-Ball Intelligence · IPL 2026 Roster Engine</div>',
+st.markdown('<div class="hero-sub">Player-Level IPL Match Prediction · Ball-by-Ball Intelligence · Reconciled Roster Engine</div>',
             unsafe_allow_html=True)
 
-if model_bundle:
-    acc = model_bundle.get("test_acc", 0)
-    st.markdown(
-        f'<div style="text-align:center;margin-bottom:.8rem">'
-        f'<span style="background:rgba(72,199,142,.15);border:1px solid rgba(72,199,142,.4);'
-        f'color:#48c78e;border-radius:20px;padding:.28rem 1rem;font-size:.82rem;font-weight:600">'
-        f'✅ {model_bundle.get("model_name","Model")} · Chronological Test Accuracy: {acc:.1%} · '
-        f'{len(matches):,} matches · {len(global_stats):,} players tracked'
-        f'</span></div>', unsafe_allow_html=True)
+walk_forward = engine["walk_forward"]
+st.markdown(
+    f'<div style="text-align:center;margin-bottom:.8rem">'
+    f'<span style="background:rgba(72,199,142,.15);border:1px solid rgba(72,199,142,.4);'
+    f'color:#48c78e;border-radius:20px;padding:.28rem 1rem;font-size:.82rem;font-weight:600">'
+    f'✅ {engine["model_name"]} · Backtest {walk_forward["accuracy"]:.1%} accuracy over '
+    f'{walk_forward["matches"]} matches (2016–2024) · '
+    f'{len(matches):,} matches · {len(global_stats):,} players tracked'
+    f'</span></div>', unsafe_allow_html=True)
 
 st.divider()
 
@@ -382,6 +397,9 @@ with mc2:
     team2_name = st.selectbox("🔴 Team 2", t2_opts, index=0)
 with mc3:
     venue = st.selectbox("🏟️ Venue", venues)
+
+squad_fingerprint = get_roster_fingerprint("2026")
+squad_data = load_squad_data_fingerprinted("2026", squad_fingerprint)
 
 tc1, tc2 = st.columns(2)
 with tc1:
@@ -402,7 +420,7 @@ st.markdown(
     unsafe_allow_html=True)
 
 
-def xi_selector(team: str, dot_cls: str, col_key: str, sdata: dict) -> tuple[list[str], str | None]:
+def xi_selector(team: str, dot_cls: str, col_key: str, sdata: dict) -> tuple[list[str], str | None, str]:
     sd        = sdata.get(team, {})
     last_xi   = sd.get("last_xi", [])
     squad     = sd.get("squad", [])
@@ -493,14 +511,25 @@ def xi_selector(team: str, dot_cls: str, col_key: str, sdata: dict) -> tuple[lis
     if dups:
         st.warning(f"⚠️ Duplicate player selected in {team}: **{', '.join(dups)}**. Please ensure 11 unique players.")
 
-    return chosen, chosen_impact
+    # ── Captain ───────────────────────────────────────────────────────────────
+    listed_captain = sd.get("captain", "")
+    captain_options = list(dict.fromkeys(chosen))
+    captain_sel = st.selectbox(
+        f"🧢 {team} Captain",
+        options=captain_options,
+        index=captain_options.index(listed_captain) if listed_captain in captain_options else 0,
+        key=f"{col_key}_{team_slug}_captain",
+    )
+    st.caption(captain_summary(captain_sel))
+
+    return chosen, chosen_impact, captain_sel
 
 
 xi_col1, xi_col2 = st.columns(2)
 with xi_col1:
-    team1_xi, team1_impact = xi_selector(team1_name, "dot-blue", "t1", squad_data)
+    team1_xi, team1_impact, team1_captain = xi_selector(team1_name, "dot-blue", "t1", squad_data)
 with xi_col2:
-    team2_xi, team2_impact = xi_selector(team2_name, "dot-red", "t2", squad_data)
+    team2_xi, team2_impact, team2_captain = xi_selector(team2_name, "dot-red", "t2", squad_data)
 
 st.divider()
 
@@ -511,16 +540,9 @@ if go:
 
     # ── Compute venue stats ────────────────────────────────────────────────────
     vm    = matches[matches["venue"] == venue]
-    v_cnt = len(vm)
-    if v_cnt > 0:
-        vst = venue_stats.get(vm["id"].iloc[-1], {})
-    else:
-        vst = {}
-    v_avg   = vst.get("venue_avg_score",     160.0)
-    v_pp    = vst.get("venue_avg_pp_score",   45.0)
-    v_death = vst.get("venue_avg_death_score",45.0)
-    v_chase = vst.get("venue_chase_win_rate",  0.5)
-    v_n     = vst.get("venue_matches",          0)
+    venue_summary = venue_phase_summary(matches, deliveries, venue)
+    v_chase = venue_summary["chase_win_rate"]
+    v_n     = venue_summary["matches"]
     toss_metrics = venue_toss_metrics(vm)
 
     # ── Squad stats for analysis ───────────────────────────────────────────────
@@ -554,28 +576,6 @@ if go:
 
     bvb_net1 = float(np.mean(bvb_net_list_t1)) if bvb_net_list_t1 else 40.0
     bvb_net2 = float(np.mean(bvb_net_list_t2)) if bvb_net_list_t2 else 40.0
-    bvb_delta = float(np.clip((bvb_net1 - bvb_net2) * 0.0012, -0.07, 0.07))
-
-    # ── Strategic Toss & Venue Advantage ──────────────────────────────────────
-    t1_won_toss = (toss_winner == "team1")
-    chose_bat   = (toss_decision == "bat")
-    venue_favour_chase = (v_chase >= 0.50)
-    decision_optimal   = (venue_favour_chase and not chose_bat) or (not venue_favour_chase and chose_bat)
-    toss_magnitude     = abs(v_chase - 0.50)
-    if t1_won_toss:
-        toss_venue_edge = toss_magnitude if decision_optimal else -toss_magnitude
-    else:
-        toss_venue_edge = -toss_magnitude if decision_optimal else toss_magnitude
-    chosen_decision_rate = (
-        toss_metrics["field_win_rate"] if toss_decision == "field"
-        else toss_metrics["bat_win_rate"]
-    )
-    toss_team_sign = 1.0 if t1_won_toss else -1.0
-    toss_signal = toss_team_sign * (
-        0.04 * (toss_metrics["toss_win_rate"] - 0.5)
-        + 0.04 * (chosen_decision_rate - 0.5)
-    )
-    toss_signal = float(np.clip(toss_signal, -0.035, 0.035))
 
     # ── Calculate Decision Factors ────────────────────────────────────────────
     factors_t1 = []
@@ -619,51 +619,40 @@ if go:
 
     edge_t1 = len(factors_t1)
     edge_t2 = len(factors_t2)
-    adv_diff = (edge_t1 - edge_t2) / max(edge_t1 + edge_t2, 1)
 
     # ── Model prediction ───────────────────────────────────────────────────────
-    match_row = {
-        'diff_bat_avg':       t1b.get('squad_bat_avg', 0.0) - t2b.get('squad_bat_avg', 0.0),
-        'diff_bat_sr':        t1b.get('squad_bat_sr', 0.0) - t2b.get('squad_bat_sr', 0.0),
-        'diff_bat_death_sr':  t1b.get('squad_bat_death_sr', 0.0) - t2b.get('squad_bat_death_sr', 0.0),
-        'diff_bat_pp_sr':     t1b.get('squad_bat_pp_sr', 0.0) - t2b.get('squad_bat_pp_sr', 0.0),
-        'diff_boundary_rate': t1b.get('squad_boundary_rate', 0.0) - t2b.get('squad_boundary_rate', 0.0),
-        'diff_bowl_econ':     t2bw.get('squad_bowl_econ', 0.0) - t1bw.get('squad_bowl_econ', 0.0),
-        'diff_wicket_rate':   t1bw.get('squad_bowl_wicket_rate', 0.0) - t2bw.get('squad_bowl_wicket_rate', 0.0),
-        'diff_pp_econ':       t2bw.get('squad_pp_econ', 0.0) - t1bw.get('squad_pp_econ', 0.0),
-        'diff_death_econ':    t2bw.get('squad_death_econ', 0.0) - t1bw.get('squad_death_econ', 0.0),
-        'diff_bowl_dot_rate': t1bw.get('squad_bowl_dot_rate', 0.0) - t2bw.get('squad_bowl_dot_rate', 0.0),
-        'toss_venue_edge':    toss_venue_edge,
-    }
-
-    if model_bundle and "features" in model_bundle:
-        X_df = pd.DataFrame([{f: match_row.get(f, 0.0) for f in model_bundle["features"]}])
-        proba = model_bundle["model"].predict_proba(X_df)[0]
-        cls   = list(model_bundle["model"].classes_)
-        raw_t1p = float(proba[cls.index(1)] if 1 in cls else proba[1])
-    else:
-        raw_t1p = t1b["squad_bat_avg"] / max(t1b["squad_bat_avg"] + t2b["squad_bat_avg"], 1)
-
-    # Fuse symmetric model prediction with domain evidence differential
-    base_logit = float(np.log(np.clip(raw_t1p, 0.05, 0.95) / np.clip(1.0 - raw_t1p, 0.05, 0.95)))
-    factor_signal = float(np.clip(0.65 * adv_diff, -0.65, 0.65))
-    bvb_signal = float(np.clip(1.2 * bvb_delta, -0.084, 0.084))
-    fused_logit = base_logit + factor_signal + bvb_signal + toss_signal
-    t1p = float(np.clip(1.0 / (1.0 + np.exp(-fused_logit)), 0.08, 0.92))
+    prediction = predict_match(
+        engine, engine["state"], team1_name, team2_name, team1_xi, team2_xi, venue,
+        toss_w_sel, toss_decision,
+        captain_records.get(team1_captain), captain_records.get(team2_captain),
+    )
+    t1p = prediction["team1_prob"]
     t2p = 1.0 - t1p
+    factor_points = prediction["points"]
 
     winner   = team1_name if t1p >= t2p else team2_name
+    loser_team = team2_name if t1p >= t2p else team1_name
     win_prob = max(t1p, t2p)
-    conf_lbl = "High" if win_prob > .65 else ("Moderate" if win_prob > .55 else "Low")
-    toss_signal_t1_pct = (1.0 / (1.0 + np.exp(-toss_signal)) - 0.5) * 100
-    bvb_signal_t1_pct = (1.0 / (1.0 + np.exp(-bvb_signal)) - 0.5) * 100
+    conf_lbl = confidence_label(win_prob)
+
+    t1_bowling = prediction["team1_bowling"]  # Team 1 bowlers against Team 2 batters
+    t2_bowling = prediction["team2_bowling"]  # Team 2 bowlers against Team 1 batters
+    winner_sign = 1.0 if winner == team1_name else -1.0
+
+    toss_points = factor_points["Toss won"] + factor_points["Toss decision vs venue"]
+    toss_loser = team2_name if toss_w_sel == team1_name else team1_name
+    toss_for_winner = toss_points if toss_w_sel == team1_name else -toss_points
+    toss_summary = (
+        f"{toss_w_sel} won the toss and chose to {toss_decision}: "
+        f"{toss_for_winner:+.1f} pts for {toss_w_sel}, {-toss_for_winner:+.1f} pts for {toss_loser}"
+    )
 
     # ── WINNER BANNER ─────────────────────────────────────────────────────────
     st.markdown(f"""
     <div class="winner-banner">
         🏆 Predicted Winner: {winner}
         <span style="font-size:.88rem;font-weight:400;opacity:.75;margin-left:1rem">
-        {conf_lbl} confidence · {win_prob:.0%}
+        {conf_lbl} · {win_prob:.1%}
         </span>
     </div>""", unsafe_allow_html=True)
 
@@ -684,14 +673,20 @@ if go:
             st.progress(float(prob))
 
     st.divider()
-    st.markdown(
-        f"**Prediction evidence:** Model baseline **{raw_t1p:.1%}** for "
-        f"{team1_name} · verified factors **{factor_signal:+.2f} logit** · "
-        f"BvB **{bvb_signal_t1_pct:+.1f} percentage points** · "
-        f"toss **{toss_signal_t1_pct:+.1f} percentage points** "
-        f"(venue toss-winner match rate {toss_metrics['toss_win_rate']:.0%}; "
-        f"{toss_decision} decision match rate {chosen_decision_rate:.0%}).",
-        help="The ML model remains primary; domain signals are bounded so no single factor can dominate."
+    st.markdown(f"#### 🧮 How the {t1p:.1%} for {team1_name} was built")
+    st.dataframe(
+        pd.DataFrame([{
+            "Factor": name,
+            "Favours": (team1_name if pts > 0 else team2_name) if abs(pts) >= 0.05 else "Neutral",
+            "Points": round(abs(pts), 1),
+        } for name, pts in sorted(factor_points.items(), key=lambda item: -abs(item[1]))]),
+        hide_index=True, width="stretch",
+    )
+    st.caption(
+        f"Starts at 50%, and every factor adds or removes points for {team1_name}. "
+        f"🪙 {toss_summary}. "
+        f"Backtest on {walk_forward['matches']} earlier matches: {walk_forward['accuracy']:.1%} accuracy, "
+        "so treat this as a small edge rather than a forecast."
     )
 
     # ════════════════════════════════════════════════════════════════════════════
@@ -701,6 +696,8 @@ if go:
         "🏏 Player Scores",
         "⚔️ BvB Matchups",
         "🏟️ Pitch & Venue",
+        "📊 Bowler & Batter Projections",
+        "🧢 Captains",
         "🔍 Key Factors & AI Verdict",
     ])
 
@@ -919,41 +916,23 @@ if go:
     with tabs[2]:
         st.markdown(f"### 🏟️ Pitch & Venue Analysis — {venue}")
         st.markdown(
-            '<div class="ibox">Venue scoring patterns from historical IPL data. '
+            '<div class="ibox">Venue scoring patterns from historical IPL data, per innings. '
+            'Score averages leave out rain-shortened matches, and super overs are not counted. '
             'Helps determine whether the pitch favours batters, pacers or spinners, '
             'and whether chasing or defending is the better strategy.</div>',
             unsafe_allow_html=True)
 
         if v_n > 0:
             vm_all = matches[matches["venue"] == venue].copy()
-            all_ids = vm_all["id"].tolist()
-            v_del = deliveries[deliveries["match_id"].isin(all_ids)]
+            avg1 = venue_summary["avg_first_innings"]
+            avg2 = venue_summary["avg_second_innings"]
+            phase_pp = venue_summary["phases"]["powerplay"]
+            phase_mid = venue_summary["phases"]["middle"]
+            phase_death = venue_summary["phases"]["death"]
+            phase_top = max(phase_pp["avg_runs"], phase_mid["avg_runs"], phase_death["avg_runs"], 1)
 
-            # First innings score distribution
-            inn1 = v_del[v_del["inning"] == 1].groupby("match_id")["total_runs"].sum()
-            inn2 = v_del[v_del["inning"] == 2].groupby("match_id")["total_runs"].sum()
-
-            avg1 = inn1.mean() if len(inn1) else 160.0
-            avg2 = inn2.mean() if len(inn2) else 155.0
-
-            # PP / middle / death avg
-            pp_avg   = v_del[v_del["over"] < 6]["total_runs"].sum() / max(v_n, 1)
-            mid_avg  = v_del[(v_del["over"] >= 6) & (v_del["over"] < 15)]["total_runs"].sum() / max(v_n, 1)
-            death_avg= v_del[v_del["over"] >= 15]["total_runs"].sum() / max(v_n, 1)
-
-            # Chase success
-            chased = sum(1 for _, r in vm_all.iterrows()
-                         if r.get("toss_decision") == "field" and r["winner"] == r["toss_winner"])
-            bat_first_wins = sum(1 for _, r in vm_all.iterrows()
-                                 if r.get("toss_decision") == "bat" and r["winner"] == r["toss_winner"])
-
-            # Wickets in pp vs death
-            wkts_pp    = v_del[(v_del["over"] < 6) & (v_del["is_wicket"] == 1)].shape[0]
-            wkts_death = v_del[(v_del["over"] >= 15) & (v_del["is_wicket"] == 1)].shape[0]
-
-            # Highest / lowest scores
-            hi_score = int(inn1.max()) if len(inn1) else 0
-            lo_score = int(inn1.min()) if len(inn1) else 0
+            hi_score = venue_summary["highest_first_innings"]
+            lo_score = venue_summary["lowest_first_innings"]
 
             # Classify pitch
             if avg1 > 175:
@@ -978,13 +957,18 @@ if go:
                 chase_col = "#fac846"
 
             # Toss advantage
-            total_toss = chased + bat_first_wins
-            if total_toss > 0:
-                toss_pct = (max(chased, bat_first_wins) / total_toss) * 100
+            field_n, bat_n = toss_metrics["field_matches"], toss_metrics["bat_matches"]
+            field_rate, bat_rate = toss_metrics["field_win_rate"], toss_metrics["bat_win_rate"]
+            if field_n and bat_n:
+                best_call = "Field" if field_rate >= bat_rate else "Bat"
                 toss_advice = (
-                    f"{'Field' if chased > bat_first_wins else 'Bat'} after winning toss "
-                    f"({toss_pct:.0f}% win rate)"
+                    f"{best_call} first after winning the toss "
+                    f"(toss winner won {field_rate:.0%} fielding in {field_n} matches, "
+                    f"{bat_rate:.0%} batting in {bat_n})"
                 )
+            elif field_n or bat_n:
+                only_call, only_rate, only_n = ("Field", field_rate, field_n) if field_n else ("Bat", bat_rate, bat_n)
+                toss_advice = f"Only {only_call.lower()}-first calls so far: toss winner won {only_rate:.0%} of {only_n}"
             else:
                 toss_advice = "Insufficient toss data"
 
@@ -1004,9 +988,9 @@ if go:
             pm4.metric("Highest 1st Inn",    str(hi_score))
 
             pm5, pm6, pm7, pm8 = st.columns(4)
-            pm5.metric("PP Avg (6 ov)",       f"{pp_avg:.0f}")
-            pm6.metric("Middle Avg (9 ov)",   f"{mid_avg:.0f}")
-            pm7.metric("Death Avg (5 ov)",    f"{death_avg:.0f}")
+            pm5.metric("Powerplay (overs 1–6)", f"{phase_pp['avg_runs']:.0f}")
+            pm6.metric("Middle (overs 7–15)",   f"{phase_mid['avg_runs']:.0f}")
+            pm7.metric("Death (overs 16–20)",   f"{phase_death['avg_runs']:.0f}")
             pm8.metric("Lowest 1st Inn",      str(lo_score))
 
             st.markdown(f"""
@@ -1030,31 +1014,31 @@ if go:
     <span style="color:{'#48c78e' if '✅' in pitch_toss_match else '#fac846'};font-weight:600">{pitch_toss_match}</span>
   </div>
   <div class="an-row">
-    <span class="an-lbl">🎳 PP Wickets (avg/match)</span>
-    <span class="an-val">{wkts_pp / max(v_n,1):.1f} wkts in powerplay</span>
+    <span class="an-lbl">🎳 Powerplay Wickets (per innings)</span>
+    <span class="an-val">{phase_pp['avg_wickets']:.1f} wkts in overs 1–6</span>
   </div>
   <div class="an-row">
-    <span class="an-lbl">💥 Death Wickets (avg/match)</span>
-    <span class="an-val">{wkts_death / max(v_n,1):.1f} wkts in death overs</span>
+    <span class="an-lbl">💥 Death Wickets (per innings)</span>
+    <span class="an-val">{phase_death['avg_wickets']:.1f} wkts in overs 16–20</span>
   </div>
 
   <div style="margin-top:.8rem">
     <div class="an-head">Phase Scoring Distribution</div>
-    <div style="font-size:.78rem;color:rgba(255,255,255,.5);margin-bottom:.3rem">PP (0–5) · Mid (6–14) · Death (15–19)</div>
+    <div style="font-size:.78rem;color:rgba(255,255,255,.5);margin-bottom:.3rem">Average runs per innings · Powerplay (overs 1–6) · Middle (overs 7–15) · Death (overs 16–20)</div>
     <div style="display:flex;gap:.4rem;height:40px;align-items:flex-end">
       <div style="flex:1;text-align:center">
         <div style="background:#667eea;border-radius:4px 4px 0 0;
-             height:{int(pp_avg / max(death_avg,1) * 32)}px"></div>
-        <div style="font-size:.7rem;color:rgba(255,255,255,.5);margin-top:.2rem">PP {pp_avg:.0f}</div>
+             height:{int(phase_pp['avg_runs'] / phase_top * 32)}px"></div>
+        <div style="font-size:.7rem;color:rgba(255,255,255,.5);margin-top:.2rem">Powerplay {phase_pp['avg_runs']:.0f} ({phase_pp['run_rate']:.1f} per over)</div>
       </div>
       <div style="flex:1;text-align:center">
         <div style="background:#f093fb;border-radius:4px 4px 0 0;
-             height:{int(mid_avg / max(death_avg,1) * 32)}px"></div>
-        <div style="font-size:.7rem;color:rgba(255,255,255,.5);margin-top:.2rem">Mid {mid_avg:.0f}</div>
+             height:{int(phase_mid['avg_runs'] / phase_top * 32)}px"></div>
+        <div style="font-size:.7rem;color:rgba(255,255,255,.5);margin-top:.2rem">Middle {phase_mid['avg_runs']:.0f} ({phase_mid['run_rate']:.1f} per over)</div>
       </div>
       <div style="flex:1;text-align:center">
-        <div style="background:#f5576c;border-radius:4px 4px 0 0;height:32px"></div>
-        <div style="font-size:.7rem;color:rgba(255,255,255,.5);margin-top:.2rem">Death {death_avg:.0f}</div>
+        <div style="background:#f5576c;border-radius:4px 4px 0 0;height:{int(phase_death['avg_runs'] / phase_top * 32)}px"></div>
+        <div style="font-size:.7rem;color:rgba(255,255,255,.5);margin-top:.2rem">Death {phase_death['avg_runs']:.0f} ({phase_death['run_rate']:.1f} per over)</div>
       </div>
     </div>
   </div>
@@ -1064,57 +1048,92 @@ if go:
     <div style="display:flex;gap:1rem">
 """, unsafe_allow_html=True)
 
-            # Top scorers and wicket-takers at venue — from all XI players
+            # Best performers at the venue, from this match's XIs and all time
             all_xi = team1_xi + team2_xi
-            venue_player_stats = build_venue_player_stats(matches, deliveries, venue)
-            venue_bat = []
-            venue_bowl = []
-            for p in all_xi:
-                ps = global_stats.get(p, {})
-                venue_stats_for_player = venue_player_stats.get(p, {})
-                vba = venue_stats_for_player.get("bat_venue_avg", 0.0)
-                vbsr = venue_stats_for_player.get("bat_venue_sr", 0.0)
-                vbe = venue_stats_for_player.get("bowl_venue_econ", 0.0)
-                inns = venue_stats_for_player.get("bat_venue_innings", 0)
-                wkts = venue_stats_for_player.get("bowl_venue_wickets", 0)
-                if inns >= 2:
-                    venue_bat.append((p, vba, vbsr, inns))
-                if wkts >= 1 and venue_stats_for_player.get("bowl_venue_balls", 0) > 0:
-                    venue_bowl.append((p, vbe, wkts))
-
-            venue_bat.sort(key=lambda x: x[1], reverse=True)
-            venue_bowl.sort(key=lambda x: x[1])
+            team_of = lambda p: team1_name if p in team1_xi else team2_name
+            match_state = engine["state"]
 
             vb1, vb2 = st.columns(2)
             with vb1:
-                st.markdown("**🏏 Best Batters at this Venue**")
-                for p, va, vsr, inn in venue_bat[:5]:
-                    t = team1_name if p in team1_xi else team2_name
-                    dot_clr = "#667eea" if p in team1_xi else "#f5576c"
-                    st.markdown(
-                        f'<div class="an-row">'
-                        f'<span class="an-lbl"><span style="color:{dot_clr}">●</span> {p} <span style="color:rgba(255,255,255,.3);font-size:.72rem">({t})</span></span>'
-                        f'<span class="an-val">Avg {va:.1f} · SR {vsr:.0f}</span>'
-                        f'</div>', unsafe_allow_html=True)
-
+                st.markdown("**🏏 Best Batters at this Venue (this match)**")
+                rows = match_state.venue_batters(venue, all_xi)
+                if rows:
+                    st.dataframe(venue_batter_table(rows, team_of), hide_index=True, width="stretch")
+                else:
+                    st.caption("Neither XI has batted here yet.")
             with vb2:
-                st.markdown("**🎳 Best Bowlers at this Venue**")
-                for p, ve, vw in venue_bowl[:5]:
-                    t = team1_name if p in team1_xi else team2_name
-                    dot_clr = "#667eea" if p in team1_xi else "#f5576c"
-                    st.markdown(
-                        f'<div class="an-row">'
-                        f'<span class="an-lbl"><span style="color:{dot_clr}">●</span> {p} <span style="color:rgba(255,255,255,.3);font-size:.72rem">({t})</span></span>'
-                        f'<span class="an-val">Econ {ve:.1f} · {vw} wkts</span>'
-                        f'</div>', unsafe_allow_html=True)
+                st.markdown("**🎳 Best Bowlers at this Venue (this match)**")
+                rows = match_state.venue_bowlers(venue, all_xi)
+                if rows:
+                    st.dataframe(venue_bowler_table(rows, team_of), hide_index=True, width="stretch")
+                else:
+                    st.caption("Neither XI has bowled here yet.")
+
+            with st.expander("All-time leaders at this venue"):
+                al1, al2 = st.columns(2)
+                with al1:
+                    st.dataframe(venue_batter_table(match_state.venue_batters(venue)), hide_index=True, width="stretch")
+                with al2:
+                    st.dataframe(venue_bowler_table(match_state.venue_bowlers(venue)), hide_index=True, width="stretch")
 
             st.markdown("</div></div>", unsafe_allow_html=True)
 
         else:
             st.info(f"No historical IPL data found for **{venue}**.")
 
-    # ── TAB 4: Key Factors ─────────────────────────────────────────────────────
+    # ── TAB 4: Projections ─────────────────────────────────────────────────────
     with tabs[3]:
+        st.markdown("### 📊 Expected Bowler & Batter Output")
+        st.markdown(
+            '<div class="ibox">Each bowler\'s career rates, adjusted for the batters faced, '
+            'their head-to-head record and this venue, over a typical overs split. '
+            'Career Avg and SR are actual figures; ⚠️ small samples lean towards league average.</div>',
+            unsafe_allow_html=True)
+
+        for (bowling_team, batting_team, innings, clr) in [
+            (team1_name, team2_name, t1_bowling, "#667eea"),
+            (team2_name, team1_name, t2_bowling, "#f5576c"),
+        ]:
+            st.markdown(
+                f'<div style="font-weight:700;color:{clr};margin:.8rem 0 .4rem">'
+                f'🎳 {bowling_team} bowling to {batting_team}: expected '
+                f'{innings["wickets"]:.1f} wickets · {innings["dots"]:.0f} dot balls · {innings["runs"]:.0f} runs</div>',
+                unsafe_allow_html=True)
+            st.dataframe(bowler_table(innings["bowlers"]), hide_index=True, width="stretch")
+            st.markdown(f"**🏏 {batting_team} top order against this attack**")
+            st.dataframe(batter_table(innings["batters"]), hide_index=True, width="stretch")
+
+    # ── TAB 5: Captains ────────────────────────────────────────────────────────
+    with tabs[4]:
+        st.markdown("### 🧢 Captain Record")
+        st.markdown(
+            '<div class="ibox">Career IPL captaincy from 2008 to 2026, from the '
+            'Wikipedia list of IPL captains (last edited 19 Sep 2026). Super-over results count as Tied. '
+            'Win rate reflects the team as well as the captain, so its effect on the prediction is capped at a small amount.</div>',
+            unsafe_allow_html=True)
+        cap1, cap2 = st.columns(2)
+        for (col, team, captain, clr) in [
+            (cap1, team1_name, team1_captain, "#667eea"),
+            (cap2, team2_name, team2_captain, "#f5576c"),
+        ]:
+            with col:
+                st.markdown(f'<div style="font-weight:700;color:{clr}">{team}: {captain}</div>', unsafe_allow_html=True)
+                record = captain_records.get(captain)
+                if record:
+                    cm1, cm2, cm3, cm4 = st.columns(4)
+                    cm1.metric("Matches", record["played"])
+                    cm2.metric("Wins", record["wins"])
+                    cm3.metric("Win rate", f"{record['win_rate']:.0%}")
+                    cm4.metric("Titles", record["titles"])
+                    st.caption(
+                        f"{', '.join(record['teams'])} · {record['first']}–{record['last']} · "
+                        f"{record['losses']} lost · {record['ties']} tied · {record['no_result']} no result"
+                    )
+                else:
+                    st.caption("Has not captained in the IPL (2008–2026), so this adds no edge.")
+
+    # ── TAB 6: Key Factors ─────────────────────────────────────────────────────
+    with tabs[5]:
         st.markdown("### 🔍 Key Decision Factors & Matchup Dynamics")
 
         kf1, kf2 = st.columns(2)
@@ -1135,57 +1154,54 @@ if go:
                 st.caption("No clear statistical edge found.")
 
         # ── Final AI Verdict Paragraph ─────────────────────────────────────────
-        winner_edges = edge_t1 if winner == team1_name else edge_t2
-        loser_edges  = edge_t2 if winner == team1_name else edge_t1
-        loser_team   = team2_name if winner == team1_name else team1_name
         verdict_color = "#667eea" if winner == team1_name else "#f5576c"
 
-        win_bat = t1b if winner == team1_name else t2b
-        lose_bat = t2b if winner == team1_name else t1b
-        win_bowl = t1bw if winner == team1_name else t2bw
-        lose_bowl = t2bw if winner == team1_name else t1bw
-
-        # Dynamically determine the winner's actual key differentiators
-        strengths = []
-        if win_bat.get('squad_bat_avg', 0) > lose_bat.get('squad_bat_avg', 0) + 0.5:
-            strengths.append("superior batting average")
-        if win_bat.get('squad_bat_death_sr', 0) > lose_bat.get('squad_bat_death_sr', 0) + 2.0:
-            strengths.append("death-overs scoring acceleration")
-        if win_bat.get('squad_bat_depth', 0) > lose_bat.get('squad_bat_depth', 0) + 3.0:
-            strengths.append("lineup batting depth")
-        if win_bowl.get('squad_bowl_econ', 99) < lose_bowl.get('squad_bowl_econ', 99) - 0.2:
-            strengths.append("disciplined bowling economy")
-        if win_bowl.get('squad_bowl_wicket_rate', 0) > lose_bowl.get('squad_bowl_wicket_rate', 0) + 0.003:
-            strengths.append("wicket-taking strike rate")
-        if (winner == team1_name and bvb_net1 > bvb_net2 + 8) or (winner == team2_name and bvb_net2 > bvb_net1 + 8):
-            strengths.append("favorable player head-to-head matchups")
-        if (winner == team1_name and toss_signal > 0) or (winner == team2_name and toss_signal < 0):
-            strengths.append("the toss winner's historically stronger decision")
-
-        if strengths:
-            strength_desc = f"Their {', '.join(strengths[:2])} are decisive differentiators at {venue}."
-        else:
-            strength_desc = f"Their balanced squad composition and venue compatibility provide the tactical edge."
-
-        # Strategic toss/venue summary
-        winner_won_toss = toss_winner == ("team1" if winner == team1_name else "team2")
-        if (toss_decision == "field" and v_chase > 0.52 and winner_won_toss):
-            chase_desc = f"Additionally, winning the toss to bowl first leverages the {v_chase:.0%} chasing bias at {venue}."
-        elif (toss_decision == "bat" and v_chase < 0.48 and winner_won_toss):
-            chase_desc = f"Additionally, batting first aligns with the defensive pitch profile at {venue}."
-        else:
-            chase_desc = f"{'Chasing' if v_chase > 0.52 else 'Defending'} has historically succeeded here ({max(v_chase, 1-v_chase):.0%})."
-
-        evidence_desc = (
-            f"The BvB index is {bvb_net1:.1f} for {team1_name} versus "
-            f"{bvb_net2:.1f} for {team2_name}; the toss winner's historical "
-            f"match rate at this venue is {toss_metrics['toss_win_rate']:.0%}."
+        for_winner = sorted(
+            ((name, pts * winner_sign) for name, pts in factor_points.items() if pts * winner_sign >= 0.05),
+            key=lambda item: -item[1],
         )
+        against_winner = sorted(
+            ((name, -pts * winner_sign) for name, pts in factor_points.items() if pts * winner_sign <= -0.05),
+            key=lambda item: -item[1],
+        )
+        if for_winner:
+            support_text = "Biggest factors in their favour: " + ", ".join(
+                f"{name} (+{pts:.1f} pts)" for name, pts in for_winner[:3]
+            ) + "."
+        else:
+            support_text = "No single factor stands out in their favour."
+        against_text = (
+            f" Working against them: {against_winner[0][0]} (-{against_winner[0][1]:.1f} pts)."
+            if against_winner else ""
+        )
+
+        def attack_line(team: str, innings: dict) -> str:
+            top = max(innings["bowlers"], key=lambda b: b["exp_wickets"])
+            dots = max(innings["bowlers"], key=lambda b: b["exp_dots"])
+            leaders = (
+                f"{top['player']} ({top['exp_wickets']:.1f} wickets, {top['exp_dots']:.0f} dots)"
+                if top is dots else
+                f"{top['player']} ({top['exp_wickets']:.1f} wickets) and {dots['player']} ({dots['exp_dots']:.0f} dots)"
+            )
+            return (
+                f"{team} are expected to take {innings['wickets']:.1f} wickets with {innings['dots']:.0f} dot balls, "
+                f"led by {leaders}"
+            )
+
+        best_batter = lambda innings: max(innings["batters"], key=lambda b: b["exp_runs"])
+        t1_bat, t2_bat = best_batter(t2_bowling), best_batter(t1_bowling)
+
         verdict_text = (
-            f"<b>{winner}</b> hold the statistical upper hand with <b>{winner_edges} verified advantages</b> "
-            f"(vs {loser_edges} for {loser_team}). {strength_desc} {chase_desc} "
-            f"{evidence_desc} "
-            f"The model predicts <b>{winner} with {win_prob:.0%} confidence ({conf_lbl})</b>."
+            f"<b>{winner}</b> are the pick over {loser_team} at {win_prob:.1%} ({conf_lbl}). "
+            f"{support_text}{against_text}<br><br>"
+            f"🎳 {attack_line(team1_name, t1_bowling)}. {attack_line(team2_name, t2_bowling)}.<br><br>"
+            f"🏏 Top expected scorers: {t1_bat['player']} ({t1_bat['exp_runs']:.0f} runs at SR {t1_bat['exp_sr']:.0f}) "
+            f"for {team1_name} and {t2_bat['player']} ({t2_bat['exp_runs']:.0f} runs at SR {t2_bat['exp_sr']:.0f}) "
+            f"for {team2_name}.<br><br>"
+            f"🪙 {toss_summary}.<br><br>"
+            f"🧢 {captain_summary(team1_captain)}. {captain_summary(team2_captain)}.<br><br>"
+            f"This verdict is written from the model's numbers. In backtesting the engine picked "
+            f"{walk_forward['accuracy']:.1%} of {walk_forward['matches']} matches correctly, so a close call here is a genuine toss-up."
         )
         st.markdown(f"""
 <div class="verdict" style="background:linear-gradient(135deg,{verdict_color}18,{verdict_color}08)">

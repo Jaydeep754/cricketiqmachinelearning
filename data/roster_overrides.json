@@ -1,0 +1,26 @@
+[
+  {
+    "override_id": "OVR_2026_VR_IYER_RCB",
+    "player_id": "P_VENKATESH_IYER",
+    "canonical_name": "Venkatesh Iyer",
+    "season": "2026",
+    "action": "assign",
+    "target_team": "Royal Challengers Bengaluru",
+    "reason": "User-requested 2026 squad alignment for Venkatesh Iyer at RCB",
+    "source": "manual_user_specification",
+    "source_date": "2026-10-27",
+    "verified_by": "CricketIQ Engineering"
+  },
+  {
+    "override_id": "OVR_2026_DUFFY_RCB",
+    "player_id": "P_JACOB_DUFFY",
+    "canonical_name": "Jacob Duffy",
+    "season": "2026",
+    "action": "assign",
+    "target_team": "Royal Challengers Bengaluru",
+    "reason": "Overseas fast bowling reinforcement recruited by RCB",
+    "source": "official_squad_inclusion",
+    "source_date": "2026-10-27",
+    "verified_by": "CricketIQ Engineering"
+  }
+]

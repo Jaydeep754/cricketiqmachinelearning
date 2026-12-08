@@ -14,6 +14,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from src.data_loader import load_data
+from src.match_engine import iter_history
 from src.player_features import build_player_stats
 from src.squad_features import compute_xi_features
 from src.venue_features import build_venue_stats
@@ -53,12 +54,20 @@ ALL_FEATURES = TOSS_FEATURES + VENUE_FEATURES + TEAM_DIFF_FEATURES + TEAM1_FEATU
 def build_training_dataset(base_dir: Path) -> pd.DataFrame:
     """
     Build one feature row per historical match. No leakage.
-    Uses the actual players who batted/bowled in that match as the 'playing XI'.
+    The 'playing XI' is reconstructed to a full side (iter_history): the players who
+    batted or bowled only number 6-11 depending on how the match went, which gives
+    away the result.
     """
     matches, deliveries = load_data(base_dir)
 
+    print("Reconstructing full playing XIs...")
+    lineups = {rec["id"]: (xi1, xi2) for rec, _, xi1, xi2 in iter_history(matches, deliveries)}
+
     print(f"Building player stats for {len(matches)} matches and {len(deliveries)} deliveries...")
-    match_player_stats, bvb = build_player_stats(matches, deliveries)
+    match_player_stats, bvb = build_player_stats(
+        matches, deliveries,
+        extra_players={mid: set(xi1) | set(xi2) for mid, (xi1, xi2) in lineups.items()},
+    )
 
     print("Building venue stats...")
     match_venue_stats = build_venue_stats(matches, deliveries)
@@ -77,16 +86,9 @@ def build_training_dataset(base_dir: Path) -> pd.DataFrame:
         # Get player stats snapshot for this match
         player_stats = match_player_stats.get(match_id, {})
 
-        # Reconstruct actual XI from deliveries (who batted or bowled)
-        match_deliveries = deliveries[deliveries["match_id"] == match_id]
-        team1_xi = list(
-            set(match_deliveries[match_deliveries["batting_team"] == team1]["batter"].unique()) |
-            set(match_deliveries[match_deliveries["bowling_team"] == team1]["bowler"].unique())
-        )
-        team2_xi = list(
-            set(match_deliveries[match_deliveries["batting_team"] == team2]["batter"].unique()) |
-            set(match_deliveries[match_deliveries["bowling_team"] == team2]["bowler"].unique())
-        )
+        if match_id not in lineups:
+            continue
+        team1_xi, team2_xi = lineups[match_id]
 
         if not team1_xi or not team2_xi:
             continue

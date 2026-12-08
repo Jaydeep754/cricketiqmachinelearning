@@ -1,0 +1,1164 @@
+{
+ "source": "https://en.wikipedia.org/wiki/List_of_Indian_Premier_League_captains",
+ "retrieved": "2026-10-30",
+ "page_last_edited": "2026-09-19",
+ "seasons": "2008-2026",
+ "notes": "Super-over results are counted as ties, not wins or losses.",
+ "captains": [
+  {
+   "name": "MS Dhoni",
+   "code": "MS Dhoni",
+   "teams": [
+    "CSK",
+    "RPS"
+   ],
+   "first": 2008,
+   "last": 2025,
+   "played": 235,
+   "wins": 136,
+   "losses": 97,
+   "ties": 0,
+   "no_result": 2,
+   "titles": 5
+  },
+  {
+   "name": "Rohit Sharma",
+   "code": "RG Sharma",
+   "teams": [
+    "MI"
+   ],
+   "first": 2013,
+   "last": 2023,
+   "played": 158,
+   "wins": 87,
+   "losses": 67,
+   "ties": 4,
+   "no_result": 0,
+   "titles": 5
+  },
+  {
+   "name": "Virat Kohli",
+   "code": "V Kohli",
+   "teams": [
+    "RCB"
+   ],
+   "first": 2011,
+   "last": 2023,
+   "played": 143,
+   "wins": 66,
+   "losses": 70,
+   "ties": 3,
+   "no_result": 4,
+   "titles": 0
+  },
+  {
+   "name": "Gautam Gambhir",
+   "code": "G Gambhir",
+   "teams": [
+    "DC",
+    "KKR"
+   ],
+   "first": 2009,
+   "last": 2018,
+   "played": 129,
+   "wins": 71,
+   "losses": 57,
+   "ties": 1,
+   "no_result": 0,
+   "titles": 2
+  },
+  {
+   "name": "Shreyas Iyer",
+   "code": "SS Iyer",
+   "teams": [
+    "DC",
+    "KKR",
+    "PBKS"
+   ],
+   "first": 2018,
+   "last": 2026,
+   "played": 101,
+   "wins": 55,
+   "losses": 41,
+   "ties": 2,
+   "no_result": 3,
+   "titles": 1
+  },
+  {
+   "name": "David Warner",
+   "code": "DA Warner",
+   "teams": [
+    "DC",
+    "SRH"
+   ],
+   "first": 2013,
+   "last": 2023,
+   "played": 83,
+   "wins": 40,
+   "losses": 41,
+   "ties": 2,
+   "no_result": 0,
+   "titles": 1
+  },
+  {
+   "name": "Adam Gilchrist",
+   "code": "AC Gilchrist",
+   "teams": [
+    "DCH",
+    "KXIP"
+   ],
+   "first": 2008,
+   "last": 2013,
+   "played": 74,
+   "wins": 35,
+   "losses": 39,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 1
+  },
+  {
+   "name": "Rishabh Pant",
+   "code": "RR Pant",
+   "teams": [
+    "DC",
+    "LSG"
+   ],
+   "first": 2021,
+   "last": 2026,
+   "played": 71,
+   "wins": 33,
+   "losses": 36,
+   "ties": 2,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Hardik Pandya",
+   "code": "HH Pandya",
+   "teams": [
+    "GT",
+    "MI"
+   ],
+   "first": 2022,
+   "last": 2026,
+   "played": 70,
+   "wins": 37,
+   "losses": 33,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 1
+  },
+  {
+   "name": "Sanju Samson",
+   "code": "SV Samson",
+   "teams": [
+    "RR"
+   ],
+   "first": 2021,
+   "last": 2025,
+   "played": 67,
+   "wins": 33,
+   "losses": 32,
+   "ties": 1,
+   "no_result": 1,
+   "titles": 0
+  },
+  {
+   "name": "K. L. Rahul",
+   "code": "KL Rahul",
+   "teams": [
+    "PBKS",
+    "LSG"
+   ],
+   "first": 2020,
+   "last": 2023,
+   "played": 64,
+   "wins": 31,
+   "losses": 31,
+   "ties": 2,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Shane Warne",
+   "code": "SK Warne",
+   "teams": [
+    "RR"
+   ],
+   "first": 2008,
+   "last": 2011,
+   "played": 55,
+   "wins": 30,
+   "losses": 24,
+   "ties": 1,
+   "no_result": 0,
+   "titles": 1
+  },
+  {
+   "name": "Virender Sehwag",
+   "code": "V Sehwag",
+   "teams": [
+    "DC",
+    "KXIP"
+   ],
+   "first": 2008,
+   "last": 2015,
+   "played": 53,
+   "wins": 28,
+   "losses": 24,
+   "ties": 1,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Ajinkya Rahane",
+   "code": "AM Rahane",
+   "teams": [
+    "KKR",
+    "RR",
+    "RPS"
+   ],
+   "first": 2017,
+   "last": 2026,
+   "played": 52,
+   "wins": 19,
+   "losses": 30,
+   "ties": 1,
+   "no_result": 2,
+   "titles": 0
+  },
+  {
+   "name": "Sachin Tendulkar",
+   "code": "SR Tendulkar",
+   "teams": [
+    "MI"
+   ],
+   "first": 2008,
+   "last": 2011,
+   "played": 51,
+   "wins": 30,
+   "losses": 21,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Rahul Dravid",
+   "code": "R Dravid",
+   "teams": [
+    "RR",
+    "RCB"
+   ],
+   "first": 2008,
+   "last": 2013,
+   "played": 48,
+   "wins": 22,
+   "losses": 26,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Kumar Sangakkara",
+   "code": "KC Sangakkara",
+   "teams": [
+    "KXIP",
+    "DCH",
+    "SRH"
+   ],
+   "first": 2010,
+   "last": 2013,
+   "played": 47,
+   "wins": 15,
+   "losses": 30,
+   "ties": 2,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Kane Williamson",
+   "code": "KS Williamson",
+   "teams": [
+    "SRH"
+   ],
+   "first": 2018,
+   "last": 2022,
+   "played": 46,
+   "wins": 22,
+   "losses": 23,
+   "ties": 1,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Faf du Plessis",
+   "code": "F du Plessis",
+   "teams": [
+    "DC",
+    "RCB"
+   ],
+   "first": 2022,
+   "last": 2025,
+   "played": 44,
+   "wins": 22,
+   "losses": 22,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Dinesh Karthik",
+   "code": "KD Karthik",
+   "teams": [
+    "DC",
+    "KKR"
+   ],
+   "first": 2010,
+   "last": 2020,
+   "played": 43,
+   "wins": 21,
+   "losses": 21,
+   "ties": 1,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Shubman Gill",
+   "code": "Shubman Gill",
+   "teams": [
+    "GT"
+   ],
+   "first": 2024,
+   "last": 2026,
+   "played": 43,
+   "wins": 24,
+   "losses": 19,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Steven Smith",
+   "code": "SPD Smith",
+   "teams": [
+    "PWI",
+    "RPS",
+    "RR"
+   ],
+   "first": 2012,
+   "last": 2020,
+   "played": 43,
+   "wins": 25,
+   "losses": 17,
+   "ties": 0,
+   "no_result": 1,
+   "titles": 0
+  },
+  {
+   "name": "Yuvraj Singh",
+   "code": "Yuvraj Singh",
+   "teams": [
+    "KXIP",
+    "PWI"
+   ],
+   "first": 2008,
+   "last": 2011,
+   "played": 43,
+   "wins": 21,
+   "losses": 21,
+   "ties": 0,
+   "no_result": 1,
+   "titles": 0
+  },
+  {
+   "name": "Saurav Ganguly",
+   "code": "SC Ganguly",
+   "teams": [
+    "KKR",
+    "PWI"
+   ],
+   "first": 2008,
+   "last": 2012,
+   "played": 42,
+   "wins": 17,
+   "losses": 25,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Pat Cummins",
+   "code": "PJ Cummins",
+   "teams": [
+    "SRH"
+   ],
+   "first": 2024,
+   "last": 2026,
+   "played": 38,
+   "wins": 20,
+   "losses": 17,
+   "ties": 0,
+   "no_result": 1,
+   "titles": 0
+  },
+  {
+   "name": "Suresh Raina",
+   "code": "SK Raina",
+   "teams": [
+    "CSK",
+    "GL"
+   ],
+   "first": 2010,
+   "last": 2019,
+   "played": 34,
+   "wins": 14,
+   "losses": 18,
+   "ties": 2,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Ruturaj Gaikwad",
+   "code": "RD Gaikwad",
+   "teams": [
+    "CSK"
+   ],
+   "first": 2024,
+   "last": 2026,
+   "played": 33,
+   "wins": 14,
+   "losses": 19,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "George Bailey",
+   "code": "GJ Bailey",
+   "teams": [
+    "KXIP"
+   ],
+   "first": 2014,
+   "last": 2015,
+   "played": 30,
+   "wins": 14,
+   "losses": 16,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Mahela Jayawardene",
+   "code": "DPMD Jayawardene",
+   "teams": [
+    "KXIP",
+    "KTK",
+    "DC"
+   ],
+   "first": 2010,
+   "last": 2013,
+   "played": 30,
+   "wins": 10,
+   "losses": 19,
+   "ties": 1,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Rajat Patidar",
+   "code": "RM Patidar",
+   "teams": [
+    "RCB"
+   ],
+   "first": 2025,
+   "last": 2026,
+   "played": 28,
+   "wins": 20,
+   "losses": 8,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 2
+  },
+  {
+   "name": "Ravichandran Ashwin",
+   "code": "R Ashwin",
+   "teams": [
+    "KXIP"
+   ],
+   "first": 2018,
+   "last": 2019,
+   "played": 28,
+   "wins": 12,
+   "losses": 16,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Axar Patel",
+   "code": "AR Patel",
+   "teams": [
+    "DC"
+   ],
+   "first": 2024,
+   "last": 2026,
+   "played": 27,
+   "wins": 12,
+   "losses": 13,
+   "ties": 1,
+   "no_result": 1,
+   "titles": 0
+  },
+  {
+   "name": "Shikhar Dhawan",
+   "code": "S Dhawan",
+   "teams": [
+    "SRH",
+    "PBKS"
+   ],
+   "first": 2014,
+   "last": 2024,
+   "played": 27,
+   "wins": 10,
+   "losses": 17,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Anil Kumble",
+   "code": "A Kumble",
+   "teams": [
+    "RCB"
+   ],
+   "first": 2009,
+   "last": 2010,
+   "played": 26,
+   "wins": 15,
+   "losses": 11,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Eoin Morgan",
+   "code": "EJG Morgan",
+   "teams": [
+    "KKR"
+   ],
+   "first": 2020,
+   "last": 2021,
+   "played": 24,
+   "wins": 11,
+   "losses": 12,
+   "ties": 1,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Shane Watson",
+   "code": "SR Watson",
+   "teams": [
+    "RR",
+    "RCB"
+   ],
+   "first": 2008,
+   "last": 2017,
+   "played": 24,
+   "wins": 8,
+   "losses": 13,
+   "ties": 2,
+   "no_result": 1,
+   "titles": 0
+  },
+  {
+   "name": "Zaheer Khan",
+   "code": "Z Khan",
+   "teams": [
+    "DC"
+   ],
+   "first": 2016,
+   "last": 2017,
+   "played": 23,
+   "wins": 10,
+   "losses": 13,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Daniel Vettori",
+   "code": "DL Vettori",
+   "teams": [
+    "RCB"
+   ],
+   "first": 2011,
+   "last": 2012,
+   "played": 22,
+   "wins": 12,
+   "losses": 10,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Riyan Parag",
+   "code": "R Parag",
+   "teams": [
+    "RR"
+   ],
+   "first": 2025,
+   "last": 2026,
+   "played": 22,
+   "wins": 10,
+   "losses": 12,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Harbhajan Singh",
+   "code": "Harbhajan Singh",
+   "teams": [
+    "MI"
+   ],
+   "first": 2008,
+   "last": 2012,
+   "played": 20,
+   "wins": 10,
+   "losses": 10,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Kevin Pietersen",
+   "code": "KP Pietersen",
+   "teams": [
+    "DC",
+    "RCB"
+   ],
+   "first": 2009,
+   "last": 2014,
+   "played": 17,
+   "wins": 3,
+   "losses": 14,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "JP Duminy",
+   "code": "JP Duminy",
+   "teams": [
+    "DC"
+   ],
+   "first": 2015,
+   "last": 2016,
+   "played": 16,
+   "wins": 6,
+   "losses": 9,
+   "ties": 0,
+   "no_result": 1,
+   "titles": 0
+  },
+  {
+   "name": "Mayank Agarwal",
+   "code": "MA Agarwal",
+   "teams": [
+    "PBKS"
+   ],
+   "first": 2021,
+   "last": 2022,
+   "played": 14,
+   "wins": 7,
+   "losses": 7,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Glenn Maxwell",
+   "code": "GJ Maxwell",
+   "teams": [
+    "KXIP"
+   ],
+   "first": 2017,
+   "last": 2017,
+   "played": 14,
+   "wins": 7,
+   "losses": 7,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Nitish Rana",
+   "code": "N Rana",
+   "teams": [
+    "KKR"
+   ],
+   "first": 2023,
+   "last": 2023,
+   "played": 14,
+   "wins": 6,
+   "losses": 8,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Brendon McCullum",
+   "code": "BB McCullum",
+   "teams": [
+    "KKR",
+    "GL"
+   ],
+   "first": 2009,
+   "last": 2016,
+   "played": 14,
+   "wins": 3,
+   "losses": 10,
+   "ties": 1,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Aiden Markram",
+   "code": "AK Markram",
+   "teams": [
+    "SRH"
+   ],
+   "first": 2023,
+   "last": 2023,
+   "played": 13,
+   "wins": 4,
+   "losses": 9,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Cameron White",
+   "code": "CL White",
+   "teams": [
+    "DCH",
+    "SRH"
+   ],
+   "first": 2011,
+   "last": 2013,
+   "played": 12,
+   "wins": 7,
+   "losses": 5,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "David Hussey",
+   "code": "DJ Hussey",
+   "teams": [
+    "KXIP"
+   ],
+   "first": 2012,
+   "last": 2013,
+   "played": 12,
+   "wins": 6,
+   "losses": 6,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Sam Curran",
+   "code": "SM Curran",
+   "teams": [
+    "PBKS"
+   ],
+   "first": 2023,
+   "last": 2024,
+   "played": 11,
+   "wins": 5,
+   "losses": 6,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Aaron Finch",
+   "code": "AJ Finch",
+   "teams": [
+    "PWI"
+   ],
+   "first": 2013,
+   "last": 2013,
+   "played": 10,
+   "wins": 2,
+   "losses": 8,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Murali Vijay",
+   "code": "M Vijay",
+   "teams": [
+    "KXIP"
+   ],
+   "first": 2016,
+   "last": 2016,
+   "played": 8,
+   "wins": 3,
+   "losses": 5,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Bhuvneshwar Kumar",
+   "code": "B Kumar",
+   "teams": [
+    "SRH"
+   ],
+   "first": 2019,
+   "last": 2023,
+   "played": 8,
+   "wins": 2,
+   "losses": 6,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Ravindra Jadeja",
+   "code": "RA Jadeja",
+   "teams": [
+    "CSK"
+   ],
+   "first": 2022,
+   "last": 2022,
+   "played": 8,
+   "wins": 2,
+   "losses": 6,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Ishan Kishan",
+   "code": "Ishan Kishan",
+   "teams": [
+    "SRH"
+   ],
+   "first": 2026,
+   "last": 2026,
+   "played": 7,
+   "wins": 4,
+   "losses": 3,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Kieron Pollard",
+   "code": "KA Pollard",
+   "teams": [
+    "MI"
+   ],
+   "first": 2019,
+   "last": 2021,
+   "played": 6,
+   "wins": 4,
+   "losses": 2,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Krunal Pandya",
+   "code": "KH Pandya",
+   "teams": [
+    "LSG"
+   ],
+   "first": 2023,
+   "last": 2023,
+   "played": 6,
+   "wins": 3,
+   "losses": 2,
+   "ties": 0,
+   "no_result": 1,
+   "titles": 0
+  },
+  {
+   "name": "David Miller",
+   "code": "DA Miller",
+   "teams": [
+    "KXIP"
+   ],
+   "first": 2016,
+   "last": 2016,
+   "played": 6,
+   "wins": 1,
+   "losses": 5,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "V. V. S. Laxman",
+   "code": "VVS Laxman",
+   "teams": [
+    "DCH"
+   ],
+   "first": 2008,
+   "last": 2008,
+   "played": 6,
+   "wins": 1,
+   "losses": 5,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Ricky Ponting",
+   "code": "RT Ponting",
+   "teams": [
+    "MI"
+   ],
+   "first": 2013,
+   "last": 2013,
+   "played": 6,
+   "wins": 3,
+   "losses": 3,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Suryakumar Yadav",
+   "code": "SA Yadav",
+   "teams": [
+    "MI"
+   ],
+   "first": 2023,
+   "last": 2026,
+   "played": 5,
+   "wins": 2,
+   "losses": 3,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Angelo Mathews",
+   "code": "AD Mathews",
+   "teams": [
+    "PWI"
+   ],
+   "first": 2013,
+   "last": 2013,
+   "played": 5,
+   "wins": 1,
+   "losses": 4,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Shaun Pollock",
+   "code": "SM Pollock",
+   "teams": [
+    "MI"
+   ],
+   "first": 2008,
+   "last": 2008,
+   "played": 4,
+   "wins": 3,
+   "losses": 1,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Jitesh Sharma",
+   "code": "JM Sharma",
+   "teams": [
+    "PBKS",
+    "RCB"
+   ],
+   "first": 2024,
+   "last": 2026,
+   "played": 4,
+   "wins": 2,
+   "losses": 2,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Darren Sammy",
+   "code": "DJG Sammy",
+   "teams": [
+    "SRH"
+   ],
+   "first": 2014,
+   "last": 2014,
+   "played": 4,
+   "wins": 2,
+   "losses": 2,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Karun Nair",
+   "code": "KK Nair",
+   "teams": [
+    "DC"
+   ],
+   "first": 2017,
+   "last": 2017,
+   "played": 3,
+   "wins": 2,
+   "losses": 1,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Rashid Khan",
+   "code": "Rashid Khan",
+   "teams": [
+    "GT"
+   ],
+   "first": 2022,
+   "last": 2026,
+   "played": 3,
+   "wins": 1,
+   "losses": 2,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "James Hopes",
+   "code": "JR Hopes",
+   "teams": [
+    "DC"
+   ],
+   "first": 2011,
+   "last": 2011,
+   "played": 3,
+   "wins": 0,
+   "losses": 2,
+   "ties": 0,
+   "no_result": 1,
+   "titles": 0
+  },
+  {
+   "name": "Yashasvi Jaiswal",
+   "code": "YBK Jaiswal",
+   "teams": [
+    "RR"
+   ],
+   "first": 2026,
+   "last": 2026,
+   "played": 2,
+   "wins": 1,
+   "losses": 1,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Jasprit Bumrah",
+   "code": "JJ Bumrah",
+   "teams": [
+    "MI"
+   ],
+   "first": 2026,
+   "last": 2026,
+   "played": 1,
+   "wins": 1,
+   "losses": 0,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Nicholas Pooran",
+   "code": "N Pooran",
+   "teams": [
+    "LSG"
+   ],
+   "first": 2024,
+   "last": 2024,
+   "played": 1,
+   "wins": 1,
+   "losses": 0,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Ross Taylor",
+   "code": "LRPL Taylor",
+   "teams": [
+    "PWI"
+   ],
+   "first": 2013,
+   "last": 2013,
+   "played": 1,
+   "wins": 1,
+   "losses": 0,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Dwayne Bravo",
+   "code": "DJ Bravo",
+   "teams": [
+    "MI"
+   ],
+   "first": 2010,
+   "last": 2010,
+   "played": 1,
+   "wins": 0,
+   "losses": 1,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Manish Pandey",
+   "code": "MK Pandey",
+   "teams": [
+    "SRH"
+   ],
+   "first": 2021,
+   "last": 2021,
+   "played": 1,
+   "wins": 0,
+   "losses": 1,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  },
+  {
+   "name": "Parthiv Patel",
+   "code": "PA Patel",
+   "teams": [
+    "KTK"
+   ],
+   "first": 2011,
+   "last": 2011,
+   "played": 1,
+   "wins": 0,
+   "losses": 1,
+   "ties": 0,
+   "no_result": 0,
+   "titles": 0
+  }
+ ]
+}

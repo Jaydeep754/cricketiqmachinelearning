@@ -11,8 +11,6 @@ TEAM_NAME_MAP = {
     "Kings XI Punjab": "Punjab Kings",
     "Royal Challengers Bangalore": "Royal Challengers Bengaluru",
     "Rising Pune Supergiants": "Rising Pune Supergiant",
-    "Deccan Chargers": "Sunrisers Hyderabad",
-    "Pune Warriors": "Rising Pune Supergiant",
 }
 
 VENUE_NAME_MAP = {
@@ -35,6 +33,8 @@ VENUE_NAME_MAP = {
     "Rajiv Gandhi International Stadium, Uppal, Hyderabad": "Rajiv Gandhi International Stadium",
     "Sardar Patel Stadium, Motera": "Narendra Modi Stadium, Ahmedabad",
     "Sawai Mansingh Stadium, Jaipur": "Sawai Mansingh Stadium",
+    "Sheikh Zayed Stadium": "Zayed Cricket Stadium, Abu Dhabi",
+    "Subrata Roy Sahara Stadium": "Maharashtra Cricket Association Stadium",
     "Wankhede Stadium, Mumbai": "Wankhede Stadium",
 }
 
@@ -43,6 +43,9 @@ def load_data(base_dir: Path) -> tuple[pd.DataFrame, pd.DataFrame]:
     """Load and normalise matches + deliveries CSVs."""
     matches = pd.read_csv(base_dir / "data" / "matches.csv")
     deliveries = pd.read_csv(base_dir / "data" / "deliveries.csv")
+
+    # Super overs (innings 3+) are tie-breakers, not part of any player or venue record
+    deliveries = deliveries[deliveries["inning"] <= 2].reset_index(drop=True)
 
     # Normalise team names
     team_cols = ["team1", "team2", "toss_winner", "winner"]
